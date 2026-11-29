@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-28T14:07:00",
+  "generated": "2026-11-29T14:08:43",
   "window_days": 120,
   "sources": [
     {
@@ -71,7 +71,7 @@
       "name": "Edilex, uutiset",
       "court": "Edilex",
       "ok": true,
-      "fetched": 81,
+      "fetched": 80,
       "error": ""
     },
     {
