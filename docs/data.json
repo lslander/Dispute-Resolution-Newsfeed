@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29T14:08:43",
+  "generated": "2026-11-30T16:49:15",
   "window_days": 120,
   "sources": [
     {
@@ -71,7 +71,7 @@
       "name": "Edilex, uutiset",
       "court": "Edilex",
       "ok": true,
-      "fetched": 80,
+      "fetched": 82,
       "error": ""
     },
     {
@@ -107,7 +107,7 @@
     {
       "court": "Edilex",
       "source": "Edilex, uutiset",
-      "title": "Hovioikeus: Vakuutuskorvaus, prekluusio, tarpeeton oikeudenkäynti ja oikeudenkäyntikulut",
+      "title": "Hovioikeus: Vakuutuskorvaus, prekluusio, tarpeeton oikeudenkäynti ja oikeudenkäyntikulut Asiassa oli pääasian osalta hovioikeudessa B:n valituksen johdosta ratkaistavana, oliko B aloittanut tarpeettom",
       "url": "https://www.edilex.fi/uutiset/104099",
       "date": "2026-11-26",
       "keywords": "",
