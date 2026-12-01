@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T16:49:15",
+  "generated": "2026-12-01T23:45:14",
   "window_days": 120,
   "sources": [
     {
@@ -71,7 +71,7 @@
       "name": "Edilex, uutiset",
       "court": "Edilex",
       "ok": true,
-      "fetched": 82,
+      "fetched": 73,
       "error": ""
     },
     {
@@ -84,6 +84,72 @@
     }
   ],
   "items": [
+    {
+      "court": "Edilex",
+      "source": "Edilex, uutiset",
+      "title": "Hovioikeus: Avustajan laatima lausuma oikeutti oikeudenkäyntikulujen korvaukseen Hovioikeus muutti käräjäoikeuden tuomiota ja velvoitti kantajayhtiön korvaamaan vastaajaa avustaneen henkilön oikeudenk",
+      "url": "https://www.edilex.fi/uutiset/104262",
+      "date": "2026-12-01",
+      "keywords": "",
+      "summary": "",
+      "score": 38,
+      "topics": [
+        "Prosessi ja todistelu"
+      ],
+      "tags": [
+        "tärkeä",
+        "oikeudenkäyn",
+        "oikeudenkäyntikul"
+      ]
+    },
+    {
+      "court": "KKO",
+      "source": "Korkeimman oikeuden ennakkopäätökset",
+      "title": "KKO:2026:85",
+      "url": "https://www.korkeinoikeus.fi/ennakkopaatokset/ennakkopaatokset-vuosittain/kko202685/",
+      "date": "2026-12-01",
+      "keywords": "Vahingonkorvaus – Korvattava vahinko – Kärsimys",
+      "summary": "",
+      "score": 33,
+      "topics": [
+        "Sopimus ja vahingonkorvaus"
+      ],
+      "tags": [
+        "vahingonkorvaus"
+      ]
+    },
+    {
+      "court": "Edilex",
+      "source": "Edilex, uutiset",
+      "title": "Hovioikeus: Velallinen sai pitää autonsa velkajärjestelyssä Auton myynti ei olisi lisännyt velkojien kertymää. Velkojien vaatimus uuden maksuohjelman laatimisesta hylättiin. (Vailla lainvoimaa 1.12.20",
+      "url": "https://www.edilex.fi/uutiset/104259",
+      "date": "2026-12-01",
+      "keywords": "",
+      "summary": "",
+      "score": 23,
+      "topics": [
+        "Prosessi ja todistelu"
+      ],
+      "tags": [
+        "lainvoim"
+      ]
+    },
+    {
+      "court": "Edilex",
+      "source": "Edilex, uutiset",
+      "title": "Hovioikeus: Haastehakemus täytti oikeudenkäynnin vähimmäisvaatimukset",
+      "url": "https://www.edilex.fi/uutiset/104188",
+      "date": "2026-12-01",
+      "keywords": "",
+      "summary": "",
+      "score": 23,
+      "topics": [
+        "Prosessi ja todistelu"
+      ],
+      "tags": [
+        "oikeudenkäyn"
+      ]
+    },
     {
       "court": "EUT",
       "source": "Unionin tuomioistuin (EUT ja unionin yleinen tuomioistuin)",
