@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T23:45:14",
+  "generated": "2026-12-03T04:53:47",
   "window_days": 120,
   "sources": [
     {
@@ -87,7 +87,39 @@
     {
       "court": "Edilex",
       "source": "Edilex, uutiset",
-      "title": "Hovioikeus: Avustajan laatima lausuma oikeutti oikeudenkäyntikulujen korvaukseen Hovioikeus muutti käräjäoikeuden tuomiota ja velvoitti kantajayhtiön korvaamaan vastaajaa avustaneen henkilön oikeudenk",
+      "title": "Advokaatissa julkaistua muun muassa: Oikeudenkäyntien pitkä kesto, asianajotoimistojen varautuminen kriiseihin ja tulevien juristien esiintymistaidot Asianajaja Riitta Leppiniemi perää oikeusprosessie",
+      "url": "https://www.edilex.fi/uutiset/104315",
+      "date": "2026-12-02",
+      "keywords": "",
+      "summary": "",
+      "score": 23,
+      "topics": [
+        "Prosessi ja todistelu"
+      ],
+      "tags": [
+        "oikeudenkäyn"
+      ]
+    },
+    {
+      "court": "Asianajajaliitto",
+      "source": "Suomen Asianajajaliitto",
+      "title": "Oikeudenkäyntien pitkä kesto on Suomen häpeäpilkku, sanoo asianajaja Riitta Leppiniemi Advokaatissa. Käsittelyssä myös asianajotoimistojen varautuminen kriiseihin ja tulevien juristien esiintymistaidot.",
+      "url": "https://asianajajat.fi/2026/12/02/oikeudenkayntien-pitka-kesto-on-suomen-hapeapilkku-sanoo-asianajaja-riitta-leppiniemi-advokaatissa-kasittelyssa-myos-asianajotoimistojen-varautuminen-kriiseihin-ja-tulevien-juristien-esiintymistaido/",
+      "date": "2026-12-02",
+      "keywords": "",
+      "summary": "Artikkeli  julkaistiin ensimmäisen kerran Suomen Asianajajat .",
+      "score": 13,
+      "topics": [
+        "Prosessi ja todistelu"
+      ],
+      "tags": [
+        "oikeudenkäyn"
+      ]
+    },
+    {
+      "court": "Edilex",
+      "source": "Edilex, uutiset",
+      "title": "Hovioikeus: Avustajan laatima lausuma oikeutti oikeudenkäyntikulujen korvaukseen",
       "url": "https://www.edilex.fi/uutiset/104262",
       "date": "2026-12-01",
       "keywords": "",
@@ -121,23 +153,7 @@
     {
       "court": "Edilex",
       "source": "Edilex, uutiset",
-      "title": "Hovioikeus: Velallinen sai pitää autonsa velkajärjestelyssä Auton myynti ei olisi lisännyt velkojien kertymää. Velkojien vaatimus uuden maksuohjelman laatimisesta hylättiin. (Vailla lainvoimaa 1.12.20",
-      "url": "https://www.edilex.fi/uutiset/104259",
-      "date": "2026-12-01",
-      "keywords": "",
-      "summary": "",
-      "score": 23,
-      "topics": [
-        "Prosessi ja todistelu"
-      ],
-      "tags": [
-        "lainvoim"
-      ]
-    },
-    {
-      "court": "Edilex",
-      "source": "Edilex, uutiset",
-      "title": "Hovioikeus: Haastehakemus täytti oikeudenkäynnin vähimmäisvaatimukset",
+      "title": "(päivitetty 2.12.2026 6.06) Hovioikeus: Haastehakemus täytti oikeudenkäynnin vähimmäisvaatimukset",
       "url": "https://www.edilex.fi/uutiset/104188",
       "date": "2026-12-01",
       "keywords": "",
@@ -205,38 +221,6 @@
       ]
     },
     {
-      "court": "Edilex",
-      "source": "Edilex, uutiset",
-      "title": "Hovioikeus linjasi lentoviivästysten kohtuullista reklamaatioaikaa - ennakkoratkaisua EU-tuomioistuimelta ei pyydetty",
-      "url": "https://www.edilex.fi/uutiset/104082",
-      "date": "2026-11-25",
-      "keywords": "",
-      "summary": "",
-      "score": 23,
-      "topics": [
-        "Sopimus ja vahingonkorvaus"
-      ],
-      "tags": [
-        "reklamaatio"
-      ]
-    },
-    {
-      "court": "Edilex",
-      "source": "Edilex, uutiset",
-      "title": "Hovioikeus: Oikeudenkäynnin viivästyminen",
-      "url": "https://www.edilex.fi/uutiset/104097",
-      "date": "2026-11-25",
-      "keywords": "",
-      "summary": "",
-      "score": 23,
-      "topics": [
-        "Prosessi ja todistelu"
-      ],
-      "tags": [
-        "oikeudenkäyn"
-      ]
-    },
-    {
       "court": "MAO",
       "source": "Markkinaoikeuden ratkaisut",
       "title": "MAO:558/2026",
@@ -283,23 +267,6 @@
       "tags": [
         "oikeudenkäyn",
         "ylimääräinen muutoksenhaku"
-      ]
-    },
-    {
-      "court": "MAO",
-      "source": "Markkinaoikeuden ratkaisut",
-      "title": "MAO:482/2026",
-      "url": "https://www.markkinaoikeus.fi/ratkaisut/ratkaisujen-arkisto/mao482-2026/",
-      "date": "2026-10-06",
-      "keywords": "turvaamistoimi – välliaikainen kielto – sopimaton menettely elinkeinotoiminnassa",
-      "summary": "",
-      "score": 35,
-      "topics": [
-        "Täytäntöönpano ja turvaamistoimet"
-      ],
-      "tags": [
-        "tärkeä",
-        "turvaamistoim"
       ]
     },
     {
