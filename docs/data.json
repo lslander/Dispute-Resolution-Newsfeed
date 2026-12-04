@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T04:53:47",
+  "generated": "2026-12-04T05:53:20",
   "window_days": 120,
   "sources": [
     {
@@ -71,7 +71,7 @@
       "name": "Edilex, uutiset",
       "court": "Edilex",
       "ok": true,
-      "fetched": 73,
+      "fetched": 77,
       "error": ""
     },
     {
@@ -87,7 +87,37 @@
     {
       "court": "Edilex",
       "source": "Edilex, uutiset",
-      "title": "Advokaatissa julkaistua muun muassa: Oikeudenkäyntien pitkä kesto, asianajotoimistojen varautuminen kriiseihin ja tulevien juristien esiintymistaidot Asianajaja Riitta Leppiniemi perää oikeusprosessie",
+      "title": "Hovioikeus piti luottosaatavan voimassa asiakirjojen puuttumisesta huolimatta Hovioikeus hylkäsi kuluttajan valituksen takaisinsaantiasiassa ja katsoi luottosopimuksen sekä velan pääoman määrän tullee",
+      "url": "https://www.edilex.fi/uutiset/104323",
+      "date": "2026-12-03",
+      "keywords": "",
+      "summary": "",
+      "score": 23,
+      "topics": [
+        "Täytäntöönpano ja turvaamistoimet"
+      ],
+      "tags": [
+        "takaisinsaan"
+      ]
+    },
+    {
+      "court": "Edilex",
+      "source": "Edilex, uutiset",
+      "title": "EUYT: Komissio ylitti toimivaltansa päästökaupan ilmaisia päästöoikeuksia koskevassa asiassa",
+      "url": "https://www.edilex.fi/uutiset/104325",
+      "date": "2026-12-03",
+      "keywords": "",
+      "summary": "",
+      "score": 23,
+      "topics": [],
+      "tags": [
+        "toimivalta"
+      ]
+    },
+    {
+      "court": "Edilex",
+      "source": "Edilex, uutiset",
+      "title": "Advokaatissa julkaistua muun muassa: Oikeudenkäyntien pitkä kesto, asianajotoimistojen varautuminen kriiseihin ja tulevien juristien esiintymistaidot",
       "url": "https://www.edilex.fi/uutiset/104315",
       "date": "2026-12-02",
       "keywords": "",
@@ -153,7 +183,7 @@
     {
       "court": "Edilex",
       "source": "Edilex, uutiset",
-      "title": "(päivitetty 2.12.2026 6.06) Hovioikeus: Haastehakemus täytti oikeudenkäynnin vähimmäisvaatimukset",
+      "title": "Hovioikeus: Haastehakemus täytti oikeudenkäynnin vähimmäisvaatimukset",
       "url": "https://www.edilex.fi/uutiset/104188",
       "date": "2026-12-01",
       "keywords": "",
@@ -184,24 +214,6 @@
         "oikeudenkäyn",
         "täytäntöönpano",
         "toimivalta"
-      ]
-    },
-    {
-      "court": "Edilex",
-      "source": "Edilex, uutiset",
-      "title": "Hovioikeus: Vakuutuskorvaus, prekluusio, tarpeeton oikeudenkäynti ja oikeudenkäyntikulut Asiassa oli pääasian osalta hovioikeudessa B:n valituksen johdosta ratkaistavana, oliko B aloittanut tarpeettom",
-      "url": "https://www.edilex.fi/uutiset/104099",
-      "date": "2026-11-26",
-      "keywords": "",
-      "summary": "",
-      "score": 38,
-      "topics": [
-        "Prosessi ja todistelu"
-      ],
-      "tags": [
-        "tärkeä",
-        "oikeudenkäyn",
-        "oikeudenkäyntikul"
       ]
     },
     {
