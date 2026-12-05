@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T05:53:20",
+  "generated": "2026-12-05T14:13:07",
   "window_days": 120,
   "sources": [
     {
@@ -55,7 +55,7 @@
       "name": "Unionin tuomioistuin (EUT ja unionin yleinen tuomioistuin)",
       "court": "EUT",
       "ok": true,
-      "fetched": 8,
+      "fetched": 6,
       "error": ""
     },
     {
@@ -71,7 +71,7 @@
       "name": "Edilex, uutiset",
       "court": "Edilex",
       "ok": true,
-      "fetched": 77,
+      "fetched": 79,
       "error": ""
     },
     {
@@ -87,17 +87,82 @@
     {
       "court": "Edilex",
       "source": "Edilex, uutiset",
-      "title": "Hovioikeus piti luottosaatavan voimassa asiakirjojen puuttumisesta huolimatta Hovioikeus hylkäsi kuluttajan valituksen takaisinsaantiasiassa ja katsoi luottosopimuksen sekä velan pääoman määrän tullee",
-      "url": "https://www.edilex.fi/uutiset/104323",
-      "date": "2026-12-03",
+      "title": "(päivitetty 5.12.2026 0.55) EIT: Sananvapausvalitus oikeudenkäyntikulujen verotuksesta jätettiin tutkimatta",
+      "url": "https://www.edilex.fi/uutiset/104357",
+      "date": "2026-12-04",
       "keywords": "",
       "summary": "",
-      "score": 23,
+      "score": 38,
+      "topics": [
+        "Prosessi ja todistelu"
+      ],
+      "tags": [
+        "tärkeä",
+        "oikeudenkäyn",
+        "oikeudenkäyntikul"
+      ]
+    },
+    {
+      "court": "KKO",
+      "source": "Korkeimman oikeuden ennakkopäätökset",
+      "title": "KKO:2026:86",
+      "url": "https://www.korkeinoikeus.fi/ennakkopaatokset/ennakkopaatokset-vuosittain/kko202686/",
+      "date": "2026-12-04",
+      "keywords": "Pakkokeino – Etsintä, Oikeudenkäyntimenettely",
+      "summary": "",
+      "score": 33,
+      "topics": [
+        "Prosessi ja todistelu"
+      ],
+      "tags": [
+        "oikeudenkäyn"
+      ]
+    },
+    {
+      "court": "Edilex",
+      "source": "Edilex, uutiset",
+      "title": "Hovioikeus: Sovinto ei tehnyt kuluttajasta asian voittajaa Kysymys ei ollut tilanteesta, jossa vastaaja olisi esittämällään tavalla yksinomaan pyrkinyt takaisinsaannin keinoin puuttumaan yksipuolisell",
+      "url": "https://www.edilex.fi/uutiset/104341",
+      "date": "2026-12-04",
+      "keywords": "",
+      "summary": "",
+      "score": 26,
       "topics": [
         "Täytäntöönpano ja turvaamistoimet"
       ],
       "tags": [
-        "takaisinsaan"
+        "takaisinsaan",
+        "sovinto"
+      ]
+    },
+    {
+      "court": "Edilex",
+      "source": "Edilex, uutiset",
+      "title": "Hovioikeus: Luottoyhtiö velvoitettiin korvaamaan kuluttajan kulut osittain sovintoon päättyneessä riidassa",
+      "url": "https://www.edilex.fi/uutiset/104339",
+      "date": "2026-12-04",
+      "keywords": "",
+      "summary": "",
+      "score": 23,
+      "topics": [],
+      "tags": [
+        "sovinto"
+      ]
+    },
+    {
+      "court": "Edilex",
+      "source": "Edilex, uutiset",
+      "title": "KKO äänesti ja palautti asian osin hovioikeuteen: Valittajalle myönnettiin jatkokäsittelylupa vahingonkorvausvaatimuksen osalta, mutta asunnon tarkastamisen laillisuutta hänellä ei ollut oikeutta saat",
+      "url": "https://www.edilex.fi/uutiset/104355",
+      "date": "2026-12-04",
+      "keywords": "",
+      "summary": "",
+      "score": 23,
+      "topics": [
+        "Sopimus ja vahingonkorvaus"
+      ],
+      "tags": [
+        "vahingonkorvaus"
       ]
     },
     {
@@ -112,22 +177,6 @@
       "topics": [],
       "tags": [
         "toimivalta"
-      ]
-    },
-    {
-      "court": "Edilex",
-      "source": "Edilex, uutiset",
-      "title": "Advokaatissa julkaistua muun muassa: Oikeudenkäyntien pitkä kesto, asianajotoimistojen varautuminen kriiseihin ja tulevien juristien esiintymistaidot",
-      "url": "https://www.edilex.fi/uutiset/104315",
-      "date": "2026-12-02",
-      "keywords": "",
-      "summary": "",
-      "score": 23,
-      "topics": [
-        "Prosessi ja todistelu"
-      ],
-      "tags": [
-        "oikeudenkäyn"
       ]
     },
     {
@@ -295,22 +344,6 @@
       ],
       "tags": [
         "todistel"
-      ]
-    },
-    {
-      "court": "KKO",
-      "source": "Korkeimman oikeuden ennakkopäätökset",
-      "title": "KKO:2026:71",
-      "url": "https://www.korkeinoikeus.fi/ennakkopaatokset/ennakkopaatokset-vuosittain/kko202671/",
-      "date": "2026-09-28",
-      "keywords": "Syyte – Syytteen peruuttaminen, Muutoksenhaku – Muutoksenhakuoikeus, Oikeudenkäyntimenettely – Tyytymättömyyden ilmoittaminen",
-      "summary": "",
-      "score": 33,
-      "topics": [
-        "Prosessi ja todistelu"
-      ],
-      "tags": [
-        "oikeudenkäyn"
       ]
     },
     {
