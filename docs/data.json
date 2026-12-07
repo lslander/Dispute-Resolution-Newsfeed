@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06T14:19:46",
+  "generated": "2026-12-07T16:53:31",
   "window_days": 120,
   "sources": [
     {
@@ -55,7 +55,7 @@
       "name": "Unionin tuomioistuin (EUT ja unionin yleinen tuomioistuin)",
       "court": "EUT",
       "ok": true,
-      "fetched": 6,
+      "fetched": 8,
       "error": ""
     },
     {
@@ -71,7 +71,7 @@
       "name": "Edilex, uutiset",
       "court": "Edilex",
       "ok": true,
-      "fetched": 79,
+      "fetched": 80,
       "error": ""
     },
     {
@@ -84,6 +84,40 @@
     }
   ],
   "items": [
+    {
+      "court": "Edilex",
+      "source": "Edilex, uutiset",
+      "title": "Hovioikeus kumosi käräjäoikeuden päätöksen siltä osin kuin osapuolet oli määrätty kärsimään oikeudenkäyntikulunsa vahinkonaan luottokustannusriidassa Hovioikeus katsoi, että alkuperäisiin vaatimuksiin",
+      "url": "https://www.edilex.fi/uutiset/104412",
+      "date": "2026-12-07",
+      "keywords": "",
+      "summary": "",
+      "score": 38,
+      "topics": [
+        "Prosessi ja todistelu"
+      ],
+      "tags": [
+        "tärkeä",
+        "oikeudenkäyn",
+        "oikeudenkäyntikul"
+      ]
+    },
+    {
+      "court": "Edilex",
+      "source": "Edilex, uutiset",
+      "title": "EIT: Ranska loukkasi yhtiön oikeutta oikeudenmukaiseen oikeudenkäyntiin sosiaaliturvamaksukiistassa EIT katsoi Ranskan rikkoneen EIS 6 artiklan mukaista oikeutta oikeudenmukaiseen oikeudenkäyntiin asi",
+      "url": "https://www.edilex.fi/uutiset/104348",
+      "date": "2026-12-07",
+      "keywords": "",
+      "summary": "",
+      "score": 23,
+      "topics": [
+        "Prosessi ja todistelu"
+      ],
+      "tags": [
+        "oikeudenkäyn"
+      ]
+    },
     {
       "court": "Edilex",
       "source": "Edilex, uutiset",
@@ -121,17 +155,14 @@
     {
       "court": "Edilex",
       "source": "Edilex, uutiset",
-      "title": "Hovioikeus: Sovinto ei tehnyt kuluttajasta asian voittajaa Kysymys ei ollut tilanteesta, jossa vastaaja olisi esittämällään tavalla yksinomaan pyrkinyt takaisinsaannin keinoin puuttumaan yksipuolisell",
+      "title": "Hovioikeus: Sovinto ei tehnyt kuluttajasta asian voittajaa",
       "url": "https://www.edilex.fi/uutiset/104341",
       "date": "2026-12-04",
       "keywords": "",
       "summary": "",
-      "score": 26,
-      "topics": [
-        "Täytäntöönpano ja turvaamistoimet"
-      ],
+      "score": 23,
+      "topics": [],
       "tags": [
-        "takaisinsaan",
         "sovinto"
       ]
     },
@@ -163,20 +194,6 @@
       ],
       "tags": [
         "vahingonkorvaus"
-      ]
-    },
-    {
-      "court": "Edilex",
-      "source": "Edilex, uutiset",
-      "title": "EUYT: Komissio ylitti toimivaltansa päästökaupan ilmaisia päästöoikeuksia koskevassa asiassa",
-      "url": "https://www.edilex.fi/uutiset/104325",
-      "date": "2026-12-03",
-      "keywords": "",
-      "summary": "",
-      "score": 23,
-      "topics": [],
-      "tags": [
-        "toimivalta"
       ]
     },
     {
