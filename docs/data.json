@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T16:53:31",
+  "generated": "2026-12-08T16:33:51",
   "window_days": 120,
   "sources": [
     {
@@ -71,7 +71,7 @@
       "name": "Edilex, uutiset",
       "court": "Edilex",
       "ok": true,
-      "fetched": 80,
+      "fetched": 83,
       "error": ""
     },
     {
@@ -87,7 +87,7 @@
     {
       "court": "Edilex",
       "source": "Edilex, uutiset",
-      "title": "Hovioikeus kumosi käräjäoikeuden päätöksen siltä osin kuin osapuolet oli määrätty kärsimään oikeudenkäyntikulunsa vahinkonaan luottokustannusriidassa Hovioikeus katsoi, että alkuperäisiin vaatimuksiin",
+      "title": "Hovioikeus kumosi käräjäoikeuden päätöksen siltä osin kuin osapuolet oli määrätty kärsimään oikeudenkäyntikulunsa vahinkonaan luottokustannusriidassa",
       "url": "https://www.edilex.fi/uutiset/104412",
       "date": "2026-12-07",
       "keywords": "",
@@ -105,7 +105,7 @@
     {
       "court": "Edilex",
       "source": "Edilex, uutiset",
-      "title": "EIT: Ranska loukkasi yhtiön oikeutta oikeudenmukaiseen oikeudenkäyntiin sosiaaliturvamaksukiistassa EIT katsoi Ranskan rikkoneen EIS 6 artiklan mukaista oikeutta oikeudenmukaiseen oikeudenkäyntiin asi",
+      "title": "EIT: Ranska loukkasi yhtiön oikeutta oikeudenmukaiseen oikeudenkäyntiin sosiaaliturvamaksukiistassa",
       "url": "https://www.edilex.fi/uutiset/104348",
       "date": "2026-12-07",
       "keywords": "",
@@ -116,24 +116,6 @@
       ],
       "tags": [
         "oikeudenkäyn"
-      ]
-    },
-    {
-      "court": "Edilex",
-      "source": "Edilex, uutiset",
-      "title": "(päivitetty 5.12.2026 0.55) EIT: Sananvapausvalitus oikeudenkäyntikulujen verotuksesta jätettiin tutkimatta",
-      "url": "https://www.edilex.fi/uutiset/104357",
-      "date": "2026-12-04",
-      "keywords": "",
-      "summary": "",
-      "score": 38,
-      "topics": [
-        "Prosessi ja todistelu"
-      ],
-      "tags": [
-        "tärkeä",
-        "oikeudenkäyn",
-        "oikeudenkäyntikul"
       ]
     },
     {
@@ -178,22 +160,6 @@
       "topics": [],
       "tags": [
         "sovinto"
-      ]
-    },
-    {
-      "court": "Edilex",
-      "source": "Edilex, uutiset",
-      "title": "KKO äänesti ja palautti asian osin hovioikeuteen: Valittajalle myönnettiin jatkokäsittelylupa vahingonkorvausvaatimuksen osalta, mutta asunnon tarkastamisen laillisuutta hänellä ei ollut oikeutta saat",
-      "url": "https://www.edilex.fi/uutiset/104355",
-      "date": "2026-12-04",
-      "keywords": "",
-      "summary": "",
-      "score": 23,
-      "topics": [
-        "Sopimus ja vahingonkorvaus"
-      ],
-      "tags": [
-        "vahingonkorvaus"
       ]
     },
     {
@@ -244,22 +210,6 @@
       ],
       "tags": [
         "vahingonkorvaus"
-      ]
-    },
-    {
-      "court": "Edilex",
-      "source": "Edilex, uutiset",
-      "title": "Hovioikeus: Haastehakemus täytti oikeudenkäynnin vähimmäisvaatimukset",
-      "url": "https://www.edilex.fi/uutiset/104188",
-      "date": "2026-12-01",
-      "keywords": "",
-      "summary": "",
-      "score": 23,
-      "topics": [
-        "Prosessi ja todistelu"
-      ],
-      "tags": [
-        "oikeudenkäyn"
       ]
     },
     {
@@ -345,22 +295,6 @@
       "tags": [
         "oikeudenkäyn",
         "ylimääräinen muutoksenhaku"
-      ]
-    },
-    {
-      "court": "KKO",
-      "source": "Korkeimman oikeuden ennakkopäätökset",
-      "title": "KKO:2026:72",
-      "url": "https://www.korkeinoikeus.fi/ennakkopaatokset/ennakkopaatokset-vuosittain/kko202672/",
-      "date": "2026-09-29",
-      "keywords": "Oikeusapu, Asiantuntija – Asianosaisen käyttämä asiantuntija, Todistelukustannukset",
-      "summary": "",
-      "score": 33,
-      "topics": [
-        "Prosessi ja todistelu"
-      ],
-      "tags": [
-        "todistel"
       ]
     },
     {
