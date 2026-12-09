@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T16:33:51",
+  "generated": "2026-12-09T18:50:39",
   "window_days": 120,
   "sources": [
     {
@@ -71,7 +71,7 @@
       "name": "Edilex, uutiset",
       "court": "Edilex",
       "ok": true,
-      "fetched": 83,
+      "fetched": 80,
       "error": ""
     },
     {
@@ -84,6 +84,38 @@
     }
   ],
   "items": [
+    {
+      "court": "Edilex",
+      "source": "Edilex, uutiset",
+      "title": "Apulaisoikeusasiamies: Oikaisuvaatimuksen tekemiseen tarvittavien asiakirjojen toimittaminen oikeudenkäyntiasiamiehelle vankilassa – lainsäädäntötoimet oikeusministeriön harkittavaksi Apulaisoikeusasi",
+      "url": "https://www.edilex.fi/uutiset/104481",
+      "date": "2026-12-09",
+      "keywords": "",
+      "summary": "",
+      "score": 23,
+      "topics": [
+        "Prosessi ja todistelu"
+      ],
+      "tags": [
+        "oikeudenkäyn"
+      ]
+    },
+    {
+      "court": "TT",
+      "source": "Työtuomioistuimen ratkaisut",
+      "title": "TT 2026:39",
+      "url": "https://www.tyotuomioistuin.fi/ratkaisut/ratkaisujen-arkisto/tt-202639/",
+      "date": "2026-12-09",
+      "keywords": "Koulutuslisä – Palkkaus – Työehtosopimuksen tulkinta",
+      "summary": "",
+      "score": 13,
+      "topics": [
+        "Sopimus ja vahingonkorvaus"
+      ],
+      "tags": [
+        "sopimuksen tulkin"
+      ]
+    },
     {
       "court": "Edilex",
       "source": "Edilex, uutiset",
@@ -100,22 +132,6 @@
         "tärkeä",
         "oikeudenkäyn",
         "oikeudenkäyntikul"
-      ]
-    },
-    {
-      "court": "Edilex",
-      "source": "Edilex, uutiset",
-      "title": "EIT: Ranska loukkasi yhtiön oikeutta oikeudenmukaiseen oikeudenkäyntiin sosiaaliturvamaksukiistassa",
-      "url": "https://www.edilex.fi/uutiset/104348",
-      "date": "2026-12-07",
-      "keywords": "",
-      "summary": "",
-      "score": 23,
-      "topics": [
-        "Prosessi ja todistelu"
-      ],
-      "tags": [
-        "oikeudenkäyn"
       ]
     },
     {
@@ -137,14 +153,17 @@
     {
       "court": "Edilex",
       "source": "Edilex, uutiset",
-      "title": "Hovioikeus: Sovinto ei tehnyt kuluttajasta asian voittajaa",
+      "title": "Hovioikeus: Sovinto ei tehnyt kuluttajasta asian voittajaa Kysymys ei ollut tilanteesta, jossa vastaaja olisi esittämällään tavalla yksinomaan pyrkinyt takaisinsaannin keinoin puuttumaan yksipuolisell",
       "url": "https://www.edilex.fi/uutiset/104341",
       "date": "2026-12-04",
       "keywords": "",
       "summary": "",
-      "score": 23,
-      "topics": [],
+      "score": 26,
+      "topics": [
+        "Täytäntöönpano ja turvaamistoimet"
+      ],
       "tags": [
+        "takaisinsaan",
         "sovinto"
       ]
     },
@@ -176,24 +195,6 @@
       ],
       "tags": [
         "oikeudenkäyn"
-      ]
-    },
-    {
-      "court": "Edilex",
-      "source": "Edilex, uutiset",
-      "title": "Hovioikeus: Avustajan laatima lausuma oikeutti oikeudenkäyntikulujen korvaukseen",
-      "url": "https://www.edilex.fi/uutiset/104262",
-      "date": "2026-12-01",
-      "keywords": "",
-      "summary": "",
-      "score": 38,
-      "topics": [
-        "Prosessi ja todistelu"
-      ],
-      "tags": [
-        "tärkeä",
-        "oikeudenkäyn",
-        "oikeudenkäyntikul"
       ]
     },
     {
