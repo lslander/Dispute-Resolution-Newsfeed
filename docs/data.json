@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T18:50:39",
+  "generated": "2026-12-10T20:46:40",
   "window_days": 120,
   "sources": [
     {
@@ -55,7 +55,7 @@
       "name": "Unionin tuomioistuin (EUT ja unionin yleinen tuomioistuin)",
       "court": "EUT",
       "ok": true,
-      "fetched": 8,
+      "fetched": 9,
       "error": ""
     },
     {
@@ -71,7 +71,7 @@
       "name": "Edilex, uutiset",
       "court": "Edilex",
       "ok": true,
-      "fetched": 80,
+      "fetched": 83,
       "error": ""
     },
     {
@@ -85,9 +85,99 @@
   ],
   "items": [
     {
+      "court": "EUT",
+      "source": "Unionin tuomioistuin (EUT ja unionin yleinen tuomioistuin)",
+      "title": "C-773/25 GL vastaan Zurich Insurance PLC (tuomio)",
+      "url": "https://eur-lex.europa.eu/legal-content/FI/TXT/?uri=CELEX:62025CJ0773",
+      "date": "2026-12-10",
+      "keywords": "Ennakkoratkaisupyyntö – Vapauden, turvallisuuden ja oikeuden alue – Oikeudellinen yhteistyö yksityisoikeudellisissa asioissa – Tuomioistuimen toimivalta sekä tuomioiden tunnustaminen ja täytäntöönpano siviili- ja kauppaoikeuden alalla – Lugano II ‑yleissopimus – 22 artiklan 5 kohta – Tuomioiden täytäntöönpano – Sen valtion, jossa täytäntöönpano on tapahtuva tai tapahtunut, tuomioistuinten yksinomainen toimivalta – Soveltamisala – Täytäntöönpanokelpoinen oikeudenkäyntikulujen vahvistamista koskeva määräys, joka on annettu tietyssä valtiossa maksukyvyttömän oikeushenkilön osalta – Kyseisen oikeu",
+      "summary": "ECLI:EU:C:2026:1106",
+      "score": 54,
+      "topics": [
+        "Prosessi ja todistelu",
+        "Täytäntöönpano ja turvaamistoimet"
+      ],
+      "tags": [
+        "tärkeä",
+        "oikeudenkäyn",
+        "oikeudenkäyntikul",
+        "täytäntöönpano",
+        "toimivalta"
+      ]
+    },
+    {
       "court": "Edilex",
       "source": "Edilex, uutiset",
-      "title": "Apulaisoikeusasiamies: Oikaisuvaatimuksen tekemiseen tarvittavien asiakirjojen toimittaminen oikeudenkäyntiasiamiehelle vankilassa – lainsäädäntötoimet oikeusministeriön harkittavaksi Apulaisoikeusasi",
+      "title": "Hovioikeus arvioi sovinnon vaikutusta oikeudenkäyntikuluihin EU-oikeuden tehokkuusperiaatteen valossa – ennakkopäätöskysymystä ei siirretty",
+      "url": "https://www.edilex.fi/uutiset/104504",
+      "date": "2026-12-10",
+      "keywords": "",
+      "summary": "",
+      "score": 50,
+      "topics": [
+        "Prosessi ja todistelu"
+      ],
+      "tags": [
+        "tärkeä",
+        "oikeudenkäyn",
+        "oikeudenkäyntikul"
+      ]
+    },
+    {
+      "court": "KKO",
+      "source": "Korkeimman oikeuden ennakkopäätökset",
+      "title": "KKO:2026:89",
+      "url": "https://www.korkeinoikeus.fi/ennakkopaatokset/ennakkopaatokset-vuosittain/kko202689/",
+      "date": "2026-12-10",
+      "keywords": "Oikeusvoima – Syyte, Ne bis in idem, Huumausainerikos – Törkeä huumausainerikos",
+      "summary": "",
+      "score": 45,
+      "topics": [
+        "Prosessi ja todistelu"
+      ],
+      "tags": [
+        "tärkeä",
+        "oikeusvoim"
+      ]
+    },
+    {
+      "court": "Edilex",
+      "source": "Edilex, uutiset",
+      "title": "Hovioikeus: Kuluttajan oikeudenkäyntikuluriski ei sellaisenaan ole EU-oikeuden tehokkuusperiaatteen vastainen",
+      "url": "https://www.edilex.fi/uutiset/104505",
+      "date": "2026-12-10",
+      "keywords": "",
+      "summary": "",
+      "score": 38,
+      "topics": [
+        "Prosessi ja todistelu"
+      ],
+      "tags": [
+        "tärkeä",
+        "oikeudenkäyn",
+        "oikeudenkäyntikul"
+      ]
+    },
+    {
+      "court": "Edilex",
+      "source": "Edilex, uutiset",
+      "title": "KHO: Kun päätös ei ollut valituskelpoinen, muutoksenhakijoilla ei ollut asianosaisen tiedonsaantioikeutta asiaan liittyvistä muista kuin julkisista oikeudenkäyntiasiakirjoista",
+      "url": "https://www.edilex.fi/uutiset/104517",
+      "date": "2026-12-10",
+      "keywords": "",
+      "summary": "",
+      "score": 23,
+      "topics": [
+        "Prosessi ja todistelu"
+      ],
+      "tags": [
+        "oikeudenkäyn"
+      ]
+    },
+    {
+      "court": "Edilex",
+      "source": "Edilex, uutiset",
+      "title": "Apulaisoikeusasiamies: Oikaisuvaatimuksen tekemiseen tarvittavien asiakirjojen toimittaminen oikeudenkäyntiasiamiehelle vankilassa – lainsäädäntötoimet oikeusministeriön harkittavaksi",
       "url": "https://www.edilex.fi/uutiset/104481",
       "date": "2026-12-09",
       "keywords": "",
@@ -211,26 +301,6 @@
       ],
       "tags": [
         "vahingonkorvaus"
-      ]
-    },
-    {
-      "court": "EUT",
-      "source": "Unionin tuomioistuin (EUT ja unionin yleinen tuomioistuin)",
-      "title": "C-515/25 NL, représentée par AG et EN vastaan WizzAir Hungary (tuomio)",
-      "url": "https://eur-lex.europa.eu/legal-content/FI/TXT/?uri=CELEX:62025CJ0515",
-      "date": "2026-11-26",
-      "keywords": "Ennakkoratkaisupyyntö – Oikeudellinen yhteistyö yksityisoikeudellisissa asioissa – Tuomioistuimen toimivalta sekä tuomioiden tunnustaminen ja täytäntöönpano siviili- ja kauppaoikeuden alalla – Asetus (EU) N:o 1215/2012 – 5 artiklan 1 kohta – 7 artiklan 1 kohdan a alakohta ja 5 kohta – Korvaus viivästyneestä lennosta – Kansallinen maksamismääräysmenettely – Maksamismääräyksen antamista koskevat kansalliset edellytykset – Velallisen kotipaikka kyseisessä jäsenvaltiossa – Velallisen vastustuksesta seuraava oikeudenkäyntimenettely – Pätevyyden liitännäinen tutkiminen – Erityinen toimivalta – Sivul",
-      "summary": "ECLI:EU:C:2026:1030",
-      "score": 39,
-      "topics": [
-        "Prosessi ja todistelu",
-        "Täytäntöönpano ja turvaamistoimet",
-        "Rajat ylittävät riidat"
-      ],
-      "tags": [
-        "oikeudenkäyn",
-        "täytäntöönpano",
-        "toimivalta"
       ]
     },
     {
