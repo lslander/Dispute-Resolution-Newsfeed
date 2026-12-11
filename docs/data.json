@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T20:46:40",
+  "generated": "2026-12-11T21:52:43",
   "window_days": 120,
   "sources": [
     {
@@ -55,7 +55,7 @@
       "name": "Unionin tuomioistuin (EUT ja unionin yleinen tuomioistuin)",
       "court": "EUT",
       "ok": true,
-      "fetched": 9,
+      "fetched": 6,
       "error": ""
     },
     {
@@ -71,7 +71,7 @@
       "name": "Edilex, uutiset",
       "court": "Edilex",
       "ok": true,
-      "fetched": 83,
+      "fetched": 82,
       "error": ""
     },
     {
@@ -84,6 +84,22 @@
     }
   ],
   "items": [
+    {
+      "court": "Edilex",
+      "source": "Edilex, uutiset",
+      "title": "HUS sai huomautuksen lainvastaisesta muutoksenhakukiellosta vahingonkorvauspäätöksessä",
+      "url": "https://www.edilex.fi/uutiset/104546",
+      "date": "2026-12-11",
+      "keywords": "",
+      "summary": "",
+      "score": 23,
+      "topics": [
+        "Sopimus ja vahingonkorvaus"
+      ],
+      "tags": [
+        "vahingonkorvaus"
+      ]
+    },
     {
       "court": "EUT",
       "source": "Unionin tuomioistuin (EUT ja unionin yleinen tuomioistuin)",
@@ -143,43 +159,9 @@
     {
       "court": "Edilex",
       "source": "Edilex, uutiset",
-      "title": "Hovioikeus: Kuluttajan oikeudenkäyntikuluriski ei sellaisenaan ole EU-oikeuden tehokkuusperiaatteen vastainen",
-      "url": "https://www.edilex.fi/uutiset/104505",
-      "date": "2026-12-10",
-      "keywords": "",
-      "summary": "",
-      "score": 38,
-      "topics": [
-        "Prosessi ja todistelu"
-      ],
-      "tags": [
-        "tärkeä",
-        "oikeudenkäyn",
-        "oikeudenkäyntikul"
-      ]
-    },
-    {
-      "court": "Edilex",
-      "source": "Edilex, uutiset",
       "title": "KHO: Kun päätös ei ollut valituskelpoinen, muutoksenhakijoilla ei ollut asianosaisen tiedonsaantioikeutta asiaan liittyvistä muista kuin julkisista oikeudenkäyntiasiakirjoista",
       "url": "https://www.edilex.fi/uutiset/104517",
       "date": "2026-12-10",
-      "keywords": "",
-      "summary": "",
-      "score": 23,
-      "topics": [
-        "Prosessi ja todistelu"
-      ],
-      "tags": [
-        "oikeudenkäyn"
-      ]
-    },
-    {
-      "court": "Edilex",
-      "source": "Edilex, uutiset",
-      "title": "Apulaisoikeusasiamies: Oikaisuvaatimuksen tekemiseen tarvittavien asiakirjojen toimittaminen oikeudenkäyntiasiamiehelle vankilassa – lainsäädäntötoimet oikeusministeriön harkittavaksi",
-      "url": "https://www.edilex.fi/uutiset/104481",
-      "date": "2026-12-09",
       "keywords": "",
       "summary": "",
       "score": 23,
@@ -254,20 +236,6 @@
       ],
       "tags": [
         "takaisinsaan",
-        "sovinto"
-      ]
-    },
-    {
-      "court": "Edilex",
-      "source": "Edilex, uutiset",
-      "title": "Hovioikeus: Luottoyhtiö velvoitettiin korvaamaan kuluttajan kulut osittain sovintoon päättyneessä riidassa",
-      "url": "https://www.edilex.fi/uutiset/104339",
-      "date": "2026-12-04",
-      "keywords": "",
-      "summary": "",
-      "score": 23,
-      "topics": [],
-      "tags": [
         "sovinto"
       ]
     },
