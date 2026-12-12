@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T21:52:43",
+  "generated": "2026-12-12T20:37:40",
   "window_days": 120,
   "sources": [
     {
@@ -71,7 +71,7 @@
       "name": "Edilex, uutiset",
       "court": "Edilex",
       "ok": true,
-      "fetched": 82,
+      "fetched": 81,
       "error": ""
     },
     {
@@ -191,7 +191,7 @@
     {
       "court": "Edilex",
       "source": "Edilex, uutiset",
-      "title": "Hovioikeus kumosi käräjäoikeuden päätöksen siltä osin kuin osapuolet oli määrätty kärsimään oikeudenkäyntikulunsa vahinkonaan luottokustannusriidassa",
+      "title": "Hovioikeus kumosi käräjäoikeuden päätöksen siltä osin kuin osapuolet oli määrätty kärsimään oikeudenkäyntikulunsa vahinkonaan luottokustannusriidassa Hovioikeus katsoi, että alkuperäisiin vaatimuksiin",
       "url": "https://www.edilex.fi/uutiset/104412",
       "date": "2026-12-07",
       "keywords": "",
@@ -225,17 +225,14 @@
     {
       "court": "Edilex",
       "source": "Edilex, uutiset",
-      "title": "Hovioikeus: Sovinto ei tehnyt kuluttajasta asian voittajaa Kysymys ei ollut tilanteesta, jossa vastaaja olisi esittämällään tavalla yksinomaan pyrkinyt takaisinsaannin keinoin puuttumaan yksipuolisell",
+      "title": "Hovioikeus: Sovinto ei tehnyt kuluttajasta asian voittajaa",
       "url": "https://www.edilex.fi/uutiset/104341",
       "date": "2026-12-04",
       "keywords": "",
       "summary": "",
-      "score": 26,
-      "topics": [
-        "Täytäntöönpano ja turvaamistoimet"
-      ],
+      "score": 23,
+      "topics": [],
       "tags": [
-        "takaisinsaan",
         "sovinto"
       ]
     },
