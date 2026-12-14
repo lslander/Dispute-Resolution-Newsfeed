@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T19:52:12",
+  "generated": "2026-12-14T22:21:01",
   "window_days": 120,
   "sources": [
     {
@@ -71,7 +71,7 @@
       "name": "Edilex, uutiset",
       "court": "Edilex",
       "ok": true,
-      "fetched": 81,
+      "fetched": 76,
       "error": ""
     },
     {
@@ -84,6 +84,39 @@
     }
   ],
   "items": [
+    {
+      "court": "Edilex",
+      "source": "Edilex, uutiset",
+      "title": "Hovioikeus: Kuluttajan ei tarvinnut pyrkiä sovintoon ennen takaisinsaantihakemusta",
+      "url": "https://www.edilex.fi/uutiset/104581",
+      "date": "2026-12-14",
+      "keywords": "",
+      "summary": "",
+      "score": 26,
+      "topics": [
+        "Täytäntöönpano ja turvaamistoimet"
+      ],
+      "tags": [
+        "takaisinsaan",
+        "sovinto"
+      ]
+    },
+    {
+      "court": "Edilex",
+      "source": "Edilex, uutiset",
+      "title": "Vakuutusoikeus: Lainvoimainen työkyvyttömyyseläkepäätös voi estää työttömyysetuuden maksamisen Vakuutusoikeuden mukaan työttömyysturvalain poikkeussäännöksen perusteella syntyvä oikeus työttömyysetuut",
+      "url": "https://www.edilex.fi/uutiset/104582",
+      "date": "2026-12-14",
+      "keywords": "",
+      "summary": "",
+      "score": 23,
+      "topics": [
+        "Prosessi ja todistelu"
+      ],
+      "tags": [
+        "lainvoim"
+      ]
+    },
     {
       "court": "Edilex",
       "source": "Edilex, uutiset",
@@ -119,24 +152,6 @@
         "oikeudenkäyntikul",
         "täytäntöönpano",
         "toimivalta"
-      ]
-    },
-    {
-      "court": "Edilex",
-      "source": "Edilex, uutiset",
-      "title": "Hovioikeus arvioi sovinnon vaikutusta oikeudenkäyntikuluihin EU-oikeuden tehokkuusperiaatteen valossa – ennakkopäätöskysymystä ei siirretty",
-      "url": "https://www.edilex.fi/uutiset/104504",
-      "date": "2026-12-10",
-      "keywords": "",
-      "summary": "",
-      "score": 50,
-      "topics": [
-        "Prosessi ja todistelu"
-      ],
-      "tags": [
-        "tärkeä",
-        "oikeudenkäyn",
-        "oikeudenkäyntikul"
       ]
     },
     {
@@ -191,7 +206,7 @@
     {
       "court": "Edilex",
       "source": "Edilex, uutiset",
-      "title": "Hovioikeus kumosi käräjäoikeuden päätöksen siltä osin kuin osapuolet oli määrätty kärsimään oikeudenkäyntikulunsa vahinkonaan luottokustannusriidassa Hovioikeus katsoi, että alkuperäisiin vaatimuksiin",
+      "title": "Hovioikeus kumosi käräjäoikeuden päätöksen siltä osin kuin osapuolet oli määrätty kärsimään oikeudenkäyntikulunsa vahinkonaan luottokustannusriidassa",
       "url": "https://www.edilex.fi/uutiset/104412",
       "date": "2026-12-07",
       "keywords": "",
@@ -220,20 +235,6 @@
       ],
       "tags": [
         "oikeudenkäyn"
-      ]
-    },
-    {
-      "court": "Edilex",
-      "source": "Edilex, uutiset",
-      "title": "Hovioikeus: Sovinto ei tehnyt kuluttajasta asian voittajaa",
-      "url": "https://www.edilex.fi/uutiset/104341",
-      "date": "2026-12-04",
-      "keywords": "",
-      "summary": "",
-      "score": 23,
-      "topics": [],
-      "tags": [
-        "sovinto"
       ]
     },
     {
