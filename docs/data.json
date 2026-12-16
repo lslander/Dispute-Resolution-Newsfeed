@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T01:03:05",
+  "generated": "2026-12-16T15:56:13",
   "window_days": 120,
   "sources": [
     {
@@ -55,7 +55,7 @@
       "name": "Unionin tuomioistuin (EUT ja unionin yleinen tuomioistuin)",
       "court": "EUT",
       "ok": true,
-      "fetched": 7,
+      "fetched": 5,
       "error": ""
     },
     {
@@ -71,7 +71,7 @@
       "name": "Edilex, uutiset",
       "court": "Edilex",
       "ok": true,
-      "fetched": 80,
+      "fetched": 83,
       "error": ""
     },
     {
@@ -84,6 +84,42 @@
     }
   ],
   "items": [
+    {
+      "court": "Edilex",
+      "source": "Edilex, uutiset",
+      "title": "Hovioikeus: Yksipuolisen tuomion antamisesta aiheutuneiden oikeudenkäyntikulujen korvausvelvollisuus Käräjäoikeus oli takaisinsaantihakemuksen johdosta antamallaan tuomiolla velvoittanut B:n maksamaan",
+      "url": "https://www.edilex.fi/uutiset/104663",
+      "date": "2026-12-16",
+      "keywords": "",
+      "summary": "",
+      "score": 41,
+      "topics": [
+        "Prosessi ja todistelu",
+        "Täytäntöönpano ja turvaamistoimet"
+      ],
+      "tags": [
+        "tärkeä",
+        "oikeudenkäyn",
+        "oikeudenkäyntikul",
+        "takaisinsaan"
+      ]
+    },
+    {
+      "court": "Edilex",
+      "source": "Edilex, uutiset",
+      "title": "Hovioikeus: Epäselvä vahingonkorvausvaatimus olisi pitänyt käsitellä erillään rikosasiasta",
+      "url": "https://www.edilex.fi/uutiset/104644",
+      "date": "2026-12-16",
+      "keywords": "",
+      "summary": "",
+      "score": 23,
+      "topics": [
+        "Sopimus ja vahingonkorvaus"
+      ],
+      "tags": [
+        "vahingonkorvaus"
+      ]
+    },
     {
       "court": "Edilex",
       "source": "Edilex, uutiset",
@@ -119,53 +155,6 @@
     {
       "court": "Edilex",
       "source": "Edilex, uutiset",
-      "title": "EIT poisti Slovakian Belgiaa vastaan nostaman valituksen käsittelystään – sovinto poliisin säilössä kuolleen miehen tapauksessa",
-      "url": "https://www.edilex.fi/uutiset/104620",
-      "date": "2026-12-15",
-      "keywords": "",
-      "summary": "",
-      "score": 23,
-      "topics": [],
-      "tags": [
-        "sovinto"
-      ]
-    },
-    {
-      "court": "Edilex",
-      "source": "Edilex, uutiset",
-      "title": "Hovioikeus: Kuluttajan ei tarvinnut pyrkiä sovintoon ennen takaisinsaantihakemusta",
-      "url": "https://www.edilex.fi/uutiset/104581",
-      "date": "2026-12-14",
-      "keywords": "",
-      "summary": "",
-      "score": 26,
-      "topics": [
-        "Täytäntöönpano ja turvaamistoimet"
-      ],
-      "tags": [
-        "takaisinsaan",
-        "sovinto"
-      ]
-    },
-    {
-      "court": "Edilex",
-      "source": "Edilex, uutiset",
-      "title": "Vakuutusoikeus: Lainvoimainen työkyvyttömyyseläkepäätös voi estää työttömyysetuuden maksamisen",
-      "url": "https://www.edilex.fi/uutiset/104582",
-      "date": "2026-12-14",
-      "keywords": "",
-      "summary": "",
-      "score": 23,
-      "topics": [
-        "Prosessi ja todistelu"
-      ],
-      "tags": [
-        "lainvoim"
-      ]
-    },
-    {
-      "court": "Edilex",
-      "source": "Edilex, uutiset",
       "title": "HUS sai huomautuksen lainvastaisesta muutoksenhakukiellosta vahingonkorvauspäätöksessä",
       "url": "https://www.edilex.fi/uutiset/104546",
       "date": "2026-12-11",
@@ -194,6 +183,22 @@
       "tags": [
         "tärkeä",
         "oikeusvoim"
+      ]
+    },
+    {
+      "court": "Edilex",
+      "source": "Edilex, uutiset",
+      "title": "KHO: Kun päätös ei ollut valituskelpoinen, muutoksenhakijoilla ei ollut asianosaisen tiedonsaantioikeutta asiaan liittyvistä muista kuin julkisista oikeudenkäyntiasiakirjoista",
+      "url": "https://www.edilex.fi/uutiset/104517",
+      "date": "2026-12-10",
+      "keywords": "",
+      "summary": "",
+      "score": 23,
+      "topics": [
+        "Prosessi ja todistelu"
+      ],
+      "tags": [
+        "oikeudenkäyn"
       ]
     },
     {
