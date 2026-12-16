@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T22:21:01",
+  "generated": "2026-12-16T01:03:05",
   "window_days": 120,
   "sources": [
     {
@@ -55,7 +55,7 @@
       "name": "Unionin tuomioistuin (EUT ja unionin yleinen tuomioistuin)",
       "court": "EUT",
       "ok": true,
-      "fetched": 6,
+      "fetched": 7,
       "error": ""
     },
     {
@@ -71,7 +71,7 @@
       "name": "Edilex, uutiset",
       "court": "Edilex",
       "ok": true,
-      "fetched": 76,
+      "fetched": 80,
       "error": ""
     },
     {
@@ -84,6 +84,52 @@
     }
   ],
   "items": [
+    {
+      "court": "Edilex",
+      "source": "Edilex, uutiset",
+      "title": "Pelkkä oikeudenkäyntikuluvaatimuksen tiedoksianto ei riittänyt – hovioikeus katsoi käräjäoikeuden menetelleen virheellisesti",
+      "url": "https://www.edilex.fi/uutiset/104616",
+      "date": "2026-12-15",
+      "keywords": "",
+      "summary": "",
+      "score": 38,
+      "topics": [
+        "Prosessi ja todistelu"
+      ],
+      "tags": [
+        "tärkeä",
+        "oikeudenkäyn",
+        "oikeudenkäyntikul"
+      ]
+    },
+    {
+      "court": "EUT",
+      "source": "Unionin tuomioistuin (EUT ja unionin yleinen tuomioistuin)",
+      "title": "C-553/24 Assemblée nationale de la République française vastaan Euroopan parlamentti ja Euroopan unionin neuvosto (tuomio)",
+      "url": "https://eur-lex.europa.eu/legal-content/FI/TXT/?uri=CELEX:62024CJ0553",
+      "date": "2026-12-15",
+      "keywords": "Kumoamiskanne – Pöytäkirja (N:o 2) toissijaisuus- ja suhteellisuusperiaatteen soveltamisesta – 8 artiklan ensimmäinen kohta – Kanne, jonka jäsenvaltio on toimittanut kansallisen parlamenttinsa tai sen kamarin puolesta – Unionin tuomioistuimen toimivalta – Tutkittavaksi ottaminen – Vetoaminen toissijaisuusperiaatteen sekä muiden unionin oikeussääntöjen ja periaatteiden noudattamatta jättämiseen – Asetus (EU) 2024/1351 – Turvapaikka-asioiden ja muuttoliikkeen hallinta – Yhteisvastuumekanismi – Kansainvälisen suojelun hakijoiden sisäinen siirto – Pätevyys – SEU 5 artiklan 3 kohta – Toissijaisuusp",
+      "summary": "ECLI:EU:C:2026:1121",
+      "score": 33,
+      "topics": [],
+      "tags": [
+        "toimivalta"
+      ]
+    },
+    {
+      "court": "Edilex",
+      "source": "Edilex, uutiset",
+      "title": "EIT poisti Slovakian Belgiaa vastaan nostaman valituksen käsittelystään – sovinto poliisin säilössä kuolleen miehen tapauksessa",
+      "url": "https://www.edilex.fi/uutiset/104620",
+      "date": "2026-12-15",
+      "keywords": "",
+      "summary": "",
+      "score": 23,
+      "topics": [],
+      "tags": [
+        "sovinto"
+      ]
+    },
     {
       "court": "Edilex",
       "source": "Edilex, uutiset",
@@ -104,7 +150,7 @@
     {
       "court": "Edilex",
       "source": "Edilex, uutiset",
-      "title": "Vakuutusoikeus: Lainvoimainen työkyvyttömyyseläkepäätös voi estää työttömyysetuuden maksamisen Vakuutusoikeuden mukaan työttömyysturvalain poikkeussäännöksen perusteella syntyvä oikeus työttömyysetuut",
+      "title": "Vakuutusoikeus: Lainvoimainen työkyvyttömyyseläkepäätös voi estää työttömyysetuuden maksamisen",
       "url": "https://www.edilex.fi/uutiset/104582",
       "date": "2026-12-14",
       "keywords": "",
@@ -134,27 +180,6 @@
       ]
     },
     {
-      "court": "EUT",
-      "source": "Unionin tuomioistuin (EUT ja unionin yleinen tuomioistuin)",
-      "title": "C-773/25 GL vastaan Zurich Insurance PLC (tuomio)",
-      "url": "https://eur-lex.europa.eu/legal-content/FI/TXT/?uri=CELEX:62025CJ0773",
-      "date": "2026-12-10",
-      "keywords": "Ennakkoratkaisupyyntö – Vapauden, turvallisuuden ja oikeuden alue – Oikeudellinen yhteistyö yksityisoikeudellisissa asioissa – Tuomioistuimen toimivalta sekä tuomioiden tunnustaminen ja täytäntöönpano siviili- ja kauppaoikeuden alalla – Lugano II ‑yleissopimus – 22 artiklan 5 kohta – Tuomioiden täytäntöönpano – Sen valtion, jossa täytäntöönpano on tapahtuva tai tapahtunut, tuomioistuinten yksinomainen toimivalta – Soveltamisala – Täytäntöönpanokelpoinen oikeudenkäyntikulujen vahvistamista koskeva määräys, joka on annettu tietyssä valtiossa maksukyvyttömän oikeushenkilön osalta – Kyseisen oikeu",
-      "summary": "ECLI:EU:C:2026:1106",
-      "score": 54,
-      "topics": [
-        "Prosessi ja todistelu",
-        "Täytäntöönpano ja turvaamistoimet"
-      ],
-      "tags": [
-        "tärkeä",
-        "oikeudenkäyn",
-        "oikeudenkäyntikul",
-        "täytäntöönpano",
-        "toimivalta"
-      ]
-    },
-    {
       "court": "KKO",
       "source": "Korkeimman oikeuden ennakkopäätökset",
       "title": "KKO:2026:89",
@@ -172,22 +197,6 @@
       ]
     },
     {
-      "court": "Edilex",
-      "source": "Edilex, uutiset",
-      "title": "KHO: Kun päätös ei ollut valituskelpoinen, muutoksenhakijoilla ei ollut asianosaisen tiedonsaantioikeutta asiaan liittyvistä muista kuin julkisista oikeudenkäyntiasiakirjoista",
-      "url": "https://www.edilex.fi/uutiset/104517",
-      "date": "2026-12-10",
-      "keywords": "",
-      "summary": "",
-      "score": 23,
-      "topics": [
-        "Prosessi ja todistelu"
-      ],
-      "tags": [
-        "oikeudenkäyn"
-      ]
-    },
-    {
       "court": "TT",
       "source": "Työtuomioistuimen ratkaisut",
       "title": "TT 2026:39",
@@ -201,24 +210,6 @@
       ],
       "tags": [
         "sopimuksen tulkin"
-      ]
-    },
-    {
-      "court": "Edilex",
-      "source": "Edilex, uutiset",
-      "title": "Hovioikeus kumosi käräjäoikeuden päätöksen siltä osin kuin osapuolet oli määrätty kärsimään oikeudenkäyntikulunsa vahinkonaan luottokustannusriidassa",
-      "url": "https://www.edilex.fi/uutiset/104412",
-      "date": "2026-12-07",
-      "keywords": "",
-      "summary": "",
-      "score": 38,
-      "topics": [
-        "Prosessi ja todistelu"
-      ],
-      "tags": [
-        "tärkeä",
-        "oikeudenkäyn",
-        "oikeudenkäyntikul"
       ]
     },
     {
