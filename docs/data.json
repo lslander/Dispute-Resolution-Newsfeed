@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T15:56:13",
+  "generated": "2026-12-17T11:36:46",
   "window_days": 120,
   "sources": [
     {
@@ -71,7 +71,7 @@
       "name": "Edilex, uutiset",
       "court": "Edilex",
       "ok": true,
-      "fetched": 83,
+      "fetched": 80,
       "error": ""
     },
     {
@@ -87,21 +87,67 @@
     {
       "court": "Edilex",
       "source": "Edilex, uutiset",
-      "title": "Hovioikeus: Yksipuolisen tuomion antamisesta aiheutuneiden oikeudenkäyntikulujen korvausvelvollisuus Käräjäoikeus oli takaisinsaantihakemuksen johdosta antamallaan tuomiolla velvoittanut B:n maksamaan",
-      "url": "https://www.edilex.fi/uutiset/104663",
-      "date": "2026-12-16",
+      "title": "Hovioikeus: Kanteen peruuttaminen ei estä asianosaisten oikeudenkäyntikuluvaatimusten tutkimista Hovioikeus katsoi, että käräjäoikeus oli voinut tutkia ja ratkaista asianosaisten oikeudenkäyntikuluvaa",
+      "url": "https://www.edilex.fi/uutiset/104681",
+      "date": "2026-12-17",
       "keywords": "",
       "summary": "",
-      "score": 41,
+      "score": 38,
       "topics": [
-        "Prosessi ja todistelu",
-        "Täytäntöönpano ja turvaamistoimet"
+        "Prosessi ja todistelu"
       ],
       "tags": [
         "tärkeä",
         "oikeudenkäyn",
-        "oikeudenkäyntikul",
+        "oikeudenkäyntikul"
+      ]
+    },
+    {
+      "court": "Edilex",
+      "source": "Edilex, uutiset",
+      "title": "Selvitys Kilpailu- ja kuluttajaviraston mahdollisesta seuraamusmaksun määräämistoimivallasta ja sovintomenettelystä Kilpailu- ja kuluttajavirasto tekee kilpailulain mukaisista seuraamusmaksuista esity",
+      "url": "https://www.edilex.fi/uutiset/104705",
+      "date": "2026-12-17",
+      "keywords": "",
+      "summary": "",
+      "score": 23,
+      "topics": [],
+      "tags": [
+        "sovinto"
+      ]
+    },
+    {
+      "court": "Edilex",
+      "source": "Edilex, uutiset",
+      "title": "Hovioikeus: Yksipuolisen tuomion jälkeen tehdyt maksut eivät ole peruste tuomion kumoamiselle takaisinsaannissa",
+      "url": "https://www.edilex.fi/uutiset/104686",
+      "date": "2026-12-17",
+      "keywords": "",
+      "summary": "",
+      "score": 23,
+      "topics": [
+        "Täytäntöönpano ja turvaamistoimet"
+      ],
+      "tags": [
         "takaisinsaan"
+      ]
+    },
+    {
+      "court": "Edilex",
+      "source": "Edilex, uutiset",
+      "title": "Hovioikeus: Yksipuolisen tuomion antamisesta aiheutuneiden oikeudenkäyntikulujen korvausvelvollisuus",
+      "url": "https://www.edilex.fi/uutiset/104663",
+      "date": "2026-12-16",
+      "keywords": "",
+      "summary": "",
+      "score": 38,
+      "topics": [
+        "Prosessi ja todistelu"
+      ],
+      "tags": [
+        "tärkeä",
+        "oikeudenkäyn",
+        "oikeudenkäyntikul"
       ]
     },
     {
@@ -123,7 +169,7 @@
     {
       "court": "Edilex",
       "source": "Edilex, uutiset",
-      "title": "Pelkkä oikeudenkäyntikuluvaatimuksen tiedoksianto ei riittänyt – hovioikeus katsoi käräjäoikeuden menetelleen virheellisesti",
+      "title": "Pelkkä oikeudenkäyntikuluvaatimuksen tiedoksianto ei riittänyt – hovioikeus katsoi käräjäoikeuden menetelleen virheellisesti Hovioikeuden mukaan asianosaisen oikeus tulla kuulluksi oikeudenkäyntikuluv",
       "url": "https://www.edilex.fi/uutiset/104616",
       "date": "2026-12-15",
       "keywords": "",
@@ -150,6 +196,23 @@
       "topics": [],
       "tags": [
         "toimivalta"
+      ]
+    },
+    {
+      "court": "Edilex",
+      "source": "Edilex, uutiset",
+      "title": "Hovioikeus: Kuluttajan ei tarvinnut pyrkiä sovintoon ennen takaisinsaantihakemusta",
+      "url": "https://www.edilex.fi/uutiset/104581",
+      "date": "2026-12-14",
+      "keywords": "",
+      "summary": "",
+      "score": 26,
+      "topics": [
+        "Täytäntöönpano ja turvaamistoimet"
+      ],
+      "tags": [
+        "takaisinsaan",
+        "sovinto"
       ]
     },
     {
@@ -183,22 +246,6 @@
       "tags": [
         "tärkeä",
         "oikeusvoim"
-      ]
-    },
-    {
-      "court": "Edilex",
-      "source": "Edilex, uutiset",
-      "title": "KHO: Kun päätös ei ollut valituskelpoinen, muutoksenhakijoilla ei ollut asianosaisen tiedonsaantioikeutta asiaan liittyvistä muista kuin julkisista oikeudenkäyntiasiakirjoista",
-      "url": "https://www.edilex.fi/uutiset/104517",
-      "date": "2026-12-10",
-      "keywords": "",
-      "summary": "",
-      "score": 23,
-      "topics": [
-        "Prosessi ja todistelu"
-      ],
-      "tags": [
-        "oikeudenkäyn"
       ]
     },
     {
