@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T11:36:46",
+  "generated": "2026-12-18T11:10:44",
   "window_days": 120,
   "sources": [
     {
@@ -55,7 +55,7 @@
       "name": "Unionin tuomioistuin (EUT ja unionin yleinen tuomioistuin)",
       "court": "EUT",
       "ok": true,
-      "fetched": 5,
+      "fetched": 6,
       "error": ""
     },
     {
@@ -71,7 +71,7 @@
       "name": "Edilex, uutiset",
       "court": "Edilex",
       "ok": true,
-      "fetched": 80,
+      "fetched": 81,
       "error": ""
     },
     {
@@ -87,7 +87,60 @@
     {
       "court": "Edilex",
       "source": "Edilex, uutiset",
-      "title": "Hovioikeus: Kanteen peruuttaminen ei estä asianosaisten oikeudenkäyntikuluvaatimusten tutkimista Hovioikeus katsoi, että käräjäoikeus oli voinut tutkia ja ratkaista asianosaisten oikeudenkäyntikuluvaa",
+      "title": "Hovioikeus: Autopaikkasopimuksen tulkinta – käyttömaksut ja kurtturuusut Hovioikeus katsoi tuomiossa mainituin perustein kuten käräjäoikeus, että autopaikkasopimuksen kohtaa 3 oli sen vakiintunut sove",
+      "url": "https://www.edilex.fi/uutiset/104714",
+      "date": "2026-12-18",
+      "keywords": "",
+      "summary": "",
+      "score": 23,
+      "topics": [
+        "Sopimus ja vahingonkorvaus"
+      ],
+      "tags": [
+        "sopimuksen tulkin"
+      ]
+    },
+    {
+      "court": "Edilex",
+      "source": "Edilex, uutiset",
+      "title": "EIT: Yliopiston professoria ei yllytetty väärentämään opiskelijan arvosanoja – oikeudenmukaista oikeudenkäyntiä ei loukattu EIT katsoi, ettei valittajan oikeutta oikeudenmukaiseen oikeudenkäyntiin oll",
+      "url": "https://www.edilex.fi/uutiset/104727",
+      "date": "2026-12-18",
+      "keywords": "",
+      "summary": "",
+      "score": 23,
+      "topics": [
+        "Prosessi ja todistelu"
+      ],
+      "tags": [
+        "oikeudenkäyn"
+      ]
+    },
+    {
+      "court": "EUT",
+      "source": "Unionin tuomioistuin (EUT ja unionin yleinen tuomioistuin)",
+      "title": "C-799/24 Babcock Montajes S.A. vastaan Kanadevia Inova Steinmüller GmbH (tuomio)",
+      "url": "https://eur-lex.europa.eu/legal-content/FI/TXT/?uri=CELEX:62024CJ0799",
+      "date": "2026-12-17",
+      "keywords": "Ennakkoratkaisupyyntö – Oikeudellinen yhteistyö siviili- ja kauppaoikeuden alalla – Tuomioistuimen toimivalta sekä tuomioiden tunnustaminen ja täytäntöönpano siviili- ja kauppaoikeuden alalla – Asetus (EU) N:o 1215/2012 – Tuomion käsite – 2 artiklan a alakohta – Tunnustettava tuomio – 36 artiklan 1 kohta – Jäsenvaltion tuomioistuimen välipäätös, jolla se oikeuspaikkasopimuksen vastaisesti toteaa olevansa kansainvälisesti toimivaltainen – 25 artiklan 1 kohta – Vireilläolovaikutus – 29 artiklan 1 ja 3 kohta – 31 artiklan 2 kohta – Tuomioistuinratkaisujen tunnustaminen – 45 artikla – Tunnustamise",
+      "summary": "ECLI:EU:C:2026:1126",
+      "score": 42,
+      "topics": [
+        "Prosessi ja todistelu",
+        "Täytäntöönpano ja turvaamistoimet",
+        "Rajat ylittävät riidat"
+      ],
+      "tags": [
+        "vireilläolo",
+        "täytäntöönpano",
+        "toimivalta",
+        "oikeuspaik"
+      ]
+    },
+    {
+      "court": "Edilex",
+      "source": "Edilex, uutiset",
+      "title": "Hovioikeus: Kanteen peruuttaminen ei estä asianosaisten oikeudenkäyntikuluvaatimusten tutkimista",
       "url": "https://www.edilex.fi/uutiset/104681",
       "date": "2026-12-17",
       "keywords": "",
@@ -103,9 +156,95 @@
       ]
     },
     {
+      "court": "TT",
+      "source": "Työtuomioistuimen ratkaisut",
+      "title": "TT 2026:43",
+      "url": "https://www.tyotuomioistuin.fi/ratkaisut/ratkaisujen-arkisto/tt-202643/",
+      "date": "2026-12-17",
+      "keywords": "Oikeudenkäyntikulut – Työehtosopimuksen tieten rikkominen – Vahvuuslaskenta – Valvontavelvollisuus",
+      "summary": "",
+      "score": 28,
+      "topics": [
+        "Prosessi ja todistelu"
+      ],
+      "tags": [
+        "tärkeä",
+        "oikeudenkäyn",
+        "oikeudenkäyntikul"
+      ]
+    },
+    {
+      "court": "TT",
+      "source": "Työtuomioistuimen ratkaisut",
+      "title": "TT 2026:42",
+      "url": "https://www.tyotuomioistuin.fi/ratkaisut/ratkaisujen-arkisto/tt-202642/",
+      "date": "2026-12-17",
+      "keywords": "Oikeudenkäyntikulut – Työehtosopimuksen tieten rikkominen – Vahvuuslaskenta",
+      "summary": "",
+      "score": 28,
+      "topics": [
+        "Prosessi ja todistelu"
+      ],
+      "tags": [
+        "tärkeä",
+        "oikeudenkäyn",
+        "oikeudenkäyntikul"
+      ]
+    },
+    {
+      "court": "TT",
+      "source": "Työtuomioistuimen ratkaisut",
+      "title": "TT 2026:41",
+      "url": "https://www.tyotuomioistuin.fi/ratkaisut/ratkaisujen-arkisto/tt-202641/",
+      "date": "2026-12-17",
+      "keywords": "Oikeudenkäyntikulut – Työehtosopimuksen tieten rikkominen – Vahvuuslaskenta",
+      "summary": "",
+      "score": 28,
+      "topics": [
+        "Prosessi ja todistelu"
+      ],
+      "tags": [
+        "tärkeä",
+        "oikeudenkäyn",
+        "oikeudenkäyntikul"
+      ]
+    },
+    {
+      "court": "TT",
+      "source": "Työtuomioistuimen ratkaisut",
+      "title": "TT 2026:40",
+      "url": "https://www.tyotuomioistuin.fi/ratkaisut/ratkaisujen-arkisto/tt-202640/",
+      "date": "2026-12-17",
+      "keywords": "Oikeudenkäyntikulut – Työehtosopimuksen tieten rikkominen – Vahvuuslaskenta – Valvontavelvollisuus",
+      "summary": "",
+      "score": 28,
+      "topics": [
+        "Prosessi ja todistelu"
+      ],
+      "tags": [
+        "tärkeä",
+        "oikeudenkäyn",
+        "oikeudenkäyntikul"
+      ]
+    },
+    {
       "court": "Edilex",
       "source": "Edilex, uutiset",
-      "title": "Selvitys Kilpailu- ja kuluttajaviraston mahdollisesta seuraamusmaksun määräämistoimivallasta ja sovintomenettelystä Kilpailu- ja kuluttajavirasto tekee kilpailulain mukaisista seuraamusmaksuista esity",
+      "title": "Hovioikeus: Kulutusluottoriidan sovinto ei merkinnyt kuluttajan voittaneen asiaa kokonaan",
+      "url": "https://www.edilex.fi/uutiset/104687",
+      "date": "2026-12-17",
+      "keywords": "",
+      "summary": "",
+      "score": 23,
+      "topics": [],
+      "tags": [
+        "sovinto"
+      ]
+    },
+    {
+      "court": "Edilex",
+      "source": "Edilex, uutiset",
+      "title": "Selvitys Kilpailu- ja kuluttajaviraston mahdollisesta seuraamusmaksun määräämistoimivallasta ja sovintomenettelystä",
       "url": "https://www.edilex.fi/uutiset/104705",
       "date": "2026-12-17",
       "keywords": "",
@@ -130,24 +269,6 @@
       ],
       "tags": [
         "takaisinsaan"
-      ]
-    },
-    {
-      "court": "Edilex",
-      "source": "Edilex, uutiset",
-      "title": "Hovioikeus: Yksipuolisen tuomion antamisesta aiheutuneiden oikeudenkäyntikulujen korvausvelvollisuus",
-      "url": "https://www.edilex.fi/uutiset/104663",
-      "date": "2026-12-16",
-      "keywords": "",
-      "summary": "",
-      "score": 38,
-      "topics": [
-        "Prosessi ja todistelu"
-      ],
-      "tags": [
-        "tärkeä",
-        "oikeudenkäyn",
-        "oikeudenkäyntikul"
       ]
     },
     {
@@ -182,20 +303,6 @@
         "tärkeä",
         "oikeudenkäyn",
         "oikeudenkäyntikul"
-      ]
-    },
-    {
-      "court": "EUT",
-      "source": "Unionin tuomioistuin (EUT ja unionin yleinen tuomioistuin)",
-      "title": "C-553/24 Assemblée nationale de la République française vastaan Euroopan parlamentti ja Euroopan unionin neuvosto (tuomio)",
-      "url": "https://eur-lex.europa.eu/legal-content/FI/TXT/?uri=CELEX:62024CJ0553",
-      "date": "2026-12-15",
-      "keywords": "Kumoamiskanne – Pöytäkirja (N:o 2) toissijaisuus- ja suhteellisuusperiaatteen soveltamisesta – 8 artiklan ensimmäinen kohta – Kanne, jonka jäsenvaltio on toimittanut kansallisen parlamenttinsa tai sen kamarin puolesta – Unionin tuomioistuimen toimivalta – Tutkittavaksi ottaminen – Vetoaminen toissijaisuusperiaatteen sekä muiden unionin oikeussääntöjen ja periaatteiden noudattamatta jättämiseen – Asetus (EU) 2024/1351 – Turvapaikka-asioiden ja muuttoliikkeen hallinta – Yhteisvastuumekanismi – Kansainvälisen suojelun hakijoiden sisäinen siirto – Pätevyys – SEU 5 artiklan 3 kohta – Toissijaisuusp",
-      "summary": "ECLI:EU:C:2026:1121",
-      "score": 33,
-      "topics": [],
-      "tags": [
-        "toimivalta"
       ]
     },
     {
