@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T11:10:44",
+  "generated": "2026-12-19T10:39:49",
   "window_days": 120,
   "sources": [
     {
@@ -71,7 +71,7 @@
       "name": "Edilex, uutiset",
       "court": "Edilex",
       "ok": true,
-      "fetched": 81,
+      "fetched": 83,
       "error": ""
     },
     {
@@ -87,7 +87,7 @@
     {
       "court": "Edilex",
       "source": "Edilex, uutiset",
-      "title": "Hovioikeus: Autopaikkasopimuksen tulkinta – käyttömaksut ja kurtturuusut Hovioikeus katsoi tuomiossa mainituin perustein kuten käräjäoikeus, että autopaikkasopimuksen kohtaa 3 oli sen vakiintunut sove",
+      "title": "Hovioikeus: Autopaikkasopimuksen tulkinta – käyttömaksut ja kurtturuusut",
       "url": "https://www.edilex.fi/uutiset/104714",
       "date": "2026-12-18",
       "keywords": "",
@@ -103,7 +103,7 @@
     {
       "court": "Edilex",
       "source": "Edilex, uutiset",
-      "title": "EIT: Yliopiston professoria ei yllytetty väärentämään opiskelijan arvosanoja – oikeudenmukaista oikeudenkäyntiä ei loukattu EIT katsoi, ettei valittajan oikeutta oikeudenmukaiseen oikeudenkäyntiin oll",
+      "title": "EIT: Yliopiston professoria ei yllytetty väärentämään opiskelijan arvosanoja – oikeudenmukaista oikeudenkäyntiä ei loukattu",
       "url": "https://www.edilex.fi/uutiset/104727",
       "date": "2026-12-18",
       "keywords": "",
@@ -274,6 +274,24 @@
     {
       "court": "Edilex",
       "source": "Edilex, uutiset",
+      "title": "Hovioikeus: Yksipuolisen tuomion antamisesta aiheutuneiden oikeudenkäyntikulujen korvausvelvollisuus",
+      "url": "https://www.edilex.fi/uutiset/104663",
+      "date": "2026-12-16",
+      "keywords": "",
+      "summary": "",
+      "score": 38,
+      "topics": [
+        "Prosessi ja todistelu"
+      ],
+      "tags": [
+        "tärkeä",
+        "oikeudenkäyn",
+        "oikeudenkäyntikul"
+      ]
+    },
+    {
+      "court": "Edilex",
+      "source": "Edilex, uutiset",
       "title": "Hovioikeus: Epäselvä vahingonkorvausvaatimus olisi pitänyt käsitellä erillään rikosasiasta",
       "url": "https://www.edilex.fi/uutiset/104644",
       "date": "2026-12-16",
@@ -320,22 +338,6 @@
       "tags": [
         "takaisinsaan",
         "sovinto"
-      ]
-    },
-    {
-      "court": "Edilex",
-      "source": "Edilex, uutiset",
-      "title": "HUS sai huomautuksen lainvastaisesta muutoksenhakukiellosta vahingonkorvauspäätöksessä",
-      "url": "https://www.edilex.fi/uutiset/104546",
-      "date": "2026-12-11",
-      "keywords": "",
-      "summary": "",
-      "score": 23,
-      "topics": [
-        "Sopimus ja vahingonkorvaus"
-      ],
-      "tags": [
-        "vahingonkorvaus"
       ]
     },
     {
@@ -560,22 +562,6 @@
       "topics": [],
       "tags": [
         "toimivalta"
-      ]
-    },
-    {
-      "court": "TT",
-      "source": "Työtuomioistuimen ratkaisut",
-      "title": "TT 2026:31",
-      "url": "https://www.tyotuomioistuin.fi/ratkaisut/ratkaisujen-arkisto/tt-202631/",
-      "date": "2026-08-20",
-      "keywords": "Palkkaus – Tehtäväkohtainen palkka – Vaativuuden arviointi – Virka- ja työehtosopimuksen tulkinta – Välituomio",
-      "summary": "",
-      "score": 13,
-      "topics": [
-        "Sopimus ja vahingonkorvaus"
-      ],
-      "tags": [
-        "sopimuksen tulkin"
       ]
     }
   ]
