@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T10:44:01",
+  "generated": "2026-12-21T12:52:27",
   "window_days": 120,
   "sources": [
     {
@@ -71,7 +71,7 @@
       "name": "Edilex, uutiset",
       "court": "Edilex",
       "ok": true,
-      "fetched": 83,
+      "fetched": 84,
       "error": ""
     },
     {
@@ -84,6 +84,39 @@
     }
   ],
   "items": [
+    {
+      "court": "KKO",
+      "source": "Korkeimman oikeuden ennakkopäätökset",
+      "title": "KKO:2026:95",
+      "url": "https://www.korkeinoikeus.fi/ennakkopaatokset/ennakkopaatokset-vuosittain/kko202695/",
+      "date": "2026-12-21",
+      "keywords": "Ylimääräinen muutoksenhaku – Kantelu, Oikeudenkäyntimenettely – Asianosaisen kuuleminen",
+      "summary": "",
+      "score": 36,
+      "topics": [
+        "Prosessi ja todistelu"
+      ],
+      "tags": [
+        "oikeudenkäyn",
+        "ylimääräinen muutoksenhaku"
+      ]
+    },
+    {
+      "court": "Edilex",
+      "source": "Edilex, uutiset",
+      "title": "KKO: Kantelun kohteena olevan asian käsittelyssä KKO:ssa ei ollut tapahtunut oikeudenkäyntivirhettä",
+      "url": "https://www.edilex.fi/uutiset/104787",
+      "date": "2026-12-21",
+      "keywords": "",
+      "summary": "",
+      "score": 23,
+      "topics": [
+        "Prosessi ja todistelu"
+      ],
+      "tags": [
+        "oikeudenkäyn"
+      ]
+    },
     {
       "court": "Edilex",
       "source": "Edilex, uutiset",
@@ -135,24 +168,6 @@
         "täytäntöönpano",
         "toimivalta",
         "oikeuspaik"
-      ]
-    },
-    {
-      "court": "Edilex",
-      "source": "Edilex, uutiset",
-      "title": "Hovioikeus: Kanteen peruuttaminen ei estä asianosaisten oikeudenkäyntikuluvaatimusten tutkimista",
-      "url": "https://www.edilex.fi/uutiset/104681",
-      "date": "2026-12-17",
-      "keywords": "",
-      "summary": "",
-      "score": 38,
-      "topics": [
-        "Prosessi ja todistelu"
-      ],
-      "tags": [
-        "tärkeä",
-        "oikeudenkäyn",
-        "oikeudenkäyntikul"
       ]
     },
     {
@@ -225,34 +240,6 @@
         "tärkeä",
         "oikeudenkäyn",
         "oikeudenkäyntikul"
-      ]
-    },
-    {
-      "court": "Edilex",
-      "source": "Edilex, uutiset",
-      "title": "Hovioikeus: Kulutusluottoriidan sovinto ei merkinnyt kuluttajan voittaneen asiaa kokonaan",
-      "url": "https://www.edilex.fi/uutiset/104687",
-      "date": "2026-12-17",
-      "keywords": "",
-      "summary": "",
-      "score": 23,
-      "topics": [],
-      "tags": [
-        "sovinto"
-      ]
-    },
-    {
-      "court": "Edilex",
-      "source": "Edilex, uutiset",
-      "title": "Selvitys Kilpailu- ja kuluttajaviraston mahdollisesta seuraamusmaksun määräämistoimivallasta ja sovintomenettelystä",
-      "url": "https://www.edilex.fi/uutiset/104705",
-      "date": "2026-12-17",
-      "keywords": "",
-      "summary": "",
-      "score": 23,
-      "topics": [],
-      "tags": [
-        "sovinto"
       ]
     },
     {
