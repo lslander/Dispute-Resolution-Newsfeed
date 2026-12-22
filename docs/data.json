@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T12:52:27",
+  "generated": "2026-12-22T12:35:04",
   "window_days": 120,
   "sources": [
     {
@@ -71,7 +71,7 @@
       "name": "Edilex, uutiset",
       "court": "Edilex",
       "ok": true,
-      "fetched": 84,
+      "fetched": 82,
       "error": ""
     },
     {
@@ -84,6 +84,36 @@
     }
   ],
   "items": [
+    {
+      "court": "KKO",
+      "source": "Korkeimman oikeuden ennakkopäätökset",
+      "title": "KKO:2026:96",
+      "url": "https://www.korkeinoikeus.fi/ennakkopaatokset/ennakkopaatokset-vuosittain/kko202696/",
+      "date": "2026-12-22",
+      "keywords": "Oikeudenkäyntiasiamies – Esteellisyys, Esiintymiskielto",
+      "summary": "",
+      "score": 33,
+      "topics": [
+        "Prosessi ja todistelu"
+      ],
+      "tags": [
+        "oikeudenkäyn"
+      ]
+    },
+    {
+      "court": "Edilex",
+      "source": "Edilex, uutiset",
+      "title": "Kuluttaja ja luottoyhtiö sopivat velkariidan – hovioikeus katsoi molempien hävinneen osan vaatimuksistaan Hovioikeus katsoi, että kuluttajan ja luottoyhtiön välisessä velkariidassa saavutettua sovinto",
+      "url": "https://www.edilex.fi/uutiset/104822",
+      "date": "2026-12-22",
+      "keywords": "",
+      "summary": "",
+      "score": 23,
+      "topics": [],
+      "tags": [
+        "sovinto"
+      ]
+    },
     {
       "court": "KKO",
       "source": "Korkeimman oikeuden ennakkopäätökset",
@@ -118,6 +148,23 @@
       ]
     },
     {
+      "court": "MAO",
+      "source": "Markkinaoikeuden ratkaisut",
+      "title": "MAO:618/2026",
+      "url": "https://www.markkinaoikeus.fi/ratkaisut/ratkaisujen-arkisto/mao618-2026/",
+      "date": "2026-12-18",
+      "keywords": "liikesalaisuus – tekninen ohje – sopimaton menettely elinkeinotoiminnassa",
+      "summary": "",
+      "score": 35,
+      "topics": [
+        "Sopimus ja vahingonkorvaus"
+      ],
+      "tags": [
+        "tärkeä",
+        "liikesalaisuu"
+      ]
+    },
+    {
       "court": "Edilex",
       "source": "Edilex, uutiset",
       "title": "Hovioikeus: Autopaikkasopimuksen tulkinta – käyttömaksut ja kurtturuusut",
@@ -131,22 +178,6 @@
       ],
       "tags": [
         "sopimuksen tulkin"
-      ]
-    },
-    {
-      "court": "Edilex",
-      "source": "Edilex, uutiset",
-      "title": "EIT: Yliopiston professoria ei yllytetty väärentämään opiskelijan arvosanoja – oikeudenmukaista oikeudenkäyntiä ei loukattu",
-      "url": "https://www.edilex.fi/uutiset/104727",
-      "date": "2026-12-18",
-      "keywords": "",
-      "summary": "",
-      "score": 23,
-      "topics": [
-        "Prosessi ja todistelu"
-      ],
-      "tags": [
-        "oikeudenkäyn"
       ]
     },
     {
@@ -295,7 +326,7 @@
     {
       "court": "Edilex",
       "source": "Edilex, uutiset",
-      "title": "Pelkkä oikeudenkäyntikuluvaatimuksen tiedoksianto ei riittänyt – hovioikeus katsoi käräjäoikeuden menetelleen virheellisesti Hovioikeuden mukaan asianosaisen oikeus tulla kuulluksi oikeudenkäyntikuluv",
+      "title": "Pelkkä oikeudenkäyntikuluvaatimuksen tiedoksianto ei riittänyt – hovioikeus katsoi käräjäoikeuden menetelleen virheellisesti",
       "url": "https://www.edilex.fi/uutiset/104616",
       "date": "2026-12-15",
       "keywords": "",
@@ -308,23 +339,6 @@
         "tärkeä",
         "oikeudenkäyn",
         "oikeudenkäyntikul"
-      ]
-    },
-    {
-      "court": "Edilex",
-      "source": "Edilex, uutiset",
-      "title": "Hovioikeus: Kuluttajan ei tarvinnut pyrkiä sovintoon ennen takaisinsaantihakemusta",
-      "url": "https://www.edilex.fi/uutiset/104581",
-      "date": "2026-12-14",
-      "keywords": "",
-      "summary": "",
-      "score": 26,
-      "topics": [
-        "Täytäntöönpano ja turvaamistoimet"
-      ],
-      "tags": [
-        "takaisinsaan",
-        "sovinto"
       ]
     },
     {
