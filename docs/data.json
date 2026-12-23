@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T12:35:04",
+  "generated": "2026-12-23T12:11:20",
   "window_days": 120,
   "sources": [
     {
@@ -71,7 +71,7 @@
       "name": "Edilex, uutiset",
       "court": "Edilex",
       "ok": true,
-      "fetched": 82,
+      "fetched": 83,
       "error": ""
     },
     {
@@ -84,6 +84,58 @@
     }
   ],
   "items": [
+    {
+      "court": "Edilex",
+      "source": "Edilex, uutiset",
+      "title": "Hovioikeus kumosi ja palautti käräjäoikeuden tutkimattajättämispäätöksen: Kanteenmuutoskielto, oikeuspaikkasopimuksen kohtuullisuus, aiempi ulkomainen tuomio ja Suomen tuomioistuimen toimivalta Asiass",
+      "url": "https://www.edilex.fi/uutiset/104851",
+      "date": "2026-12-23",
+      "keywords": "",
+      "summary": "",
+      "score": 26,
+      "topics": [
+        "Prosessi ja todistelu",
+        "Rajat ylittävät riidat"
+      ],
+      "tags": [
+        "toimivalta",
+        "oikeuspaik"
+      ]
+    },
+    {
+      "court": "TT",
+      "source": "Työtuomioistuimen ratkaisut",
+      "title": "TT 2026:47",
+      "url": "https://www.tyotuomioistuin.fi/ratkaisut/ratkaisujen-arkisto/tt-202647/",
+      "date": "2026-12-23",
+      "keywords": "Työehtosopimuksen tulkinta – Viikkolepo",
+      "summary": "",
+      "score": 13,
+      "topics": [
+        "Sopimus ja vahingonkorvaus"
+      ],
+      "tags": [
+        "sopimuksen tulkin"
+      ]
+    },
+    {
+      "court": "Edilex",
+      "source": "Edilex, uutiset",
+      "title": "Luottoyhtiön yli 8 000 euron saatava sovittiin 1 352 euroon – hovioikeus ei muuttanut oikeudenkäyntikuluratkaisua",
+      "url": "https://www.edilex.fi/uutiset/104845",
+      "date": "2026-12-22",
+      "keywords": "",
+      "summary": "",
+      "score": 38,
+      "topics": [
+        "Prosessi ja todistelu"
+      ],
+      "tags": [
+        "tärkeä",
+        "oikeudenkäyn",
+        "oikeudenkäyntikul"
+      ]
+    },
     {
       "court": "KKO",
       "source": "Korkeimman oikeuden ennakkopäätökset",
@@ -103,15 +155,17 @@
     {
       "court": "Edilex",
       "source": "Edilex, uutiset",
-      "title": "Kuluttaja ja luottoyhtiö sopivat velkariidan – hovioikeus katsoi molempien hävinneen osan vaatimuksistaan Hovioikeus katsoi, että kuluttajan ja luottoyhtiön välisessä velkariidassa saavutettua sovinto",
-      "url": "https://www.edilex.fi/uutiset/104822",
+      "title": "Hovioikeus: Yksipuolisen tuomion jälkeen tehtyjä velanlyhennyksiä ei huomioida takaisinsaannissa",
+      "url": "https://www.edilex.fi/uutiset/104844",
       "date": "2026-12-22",
       "keywords": "",
       "summary": "",
       "score": 23,
-      "topics": [],
+      "topics": [
+        "Täytäntöönpano ja turvaamistoimet"
+      ],
       "tags": [
-        "sovinto"
+        "takaisinsaan"
       ]
     },
     {
@@ -202,6 +256,24 @@
       ]
     },
     {
+      "court": "Edilex",
+      "source": "Edilex, uutiset",
+      "title": "Hovioikeus: Kanteen peruuttaminen ei estä asianosaisten oikeudenkäyntikuluvaatimusten tutkimista",
+      "url": "https://www.edilex.fi/uutiset/104681",
+      "date": "2026-12-17",
+      "keywords": "",
+      "summary": "",
+      "score": 38,
+      "topics": [
+        "Prosessi ja todistelu"
+      ],
+      "tags": [
+        "tärkeä",
+        "oikeudenkäyn",
+        "oikeudenkäyntikul"
+      ]
+    },
+    {
       "court": "TT",
       "source": "Työtuomioistuimen ratkaisut",
       "title": "TT 2026:43",
@@ -276,7 +348,7 @@
     {
       "court": "Edilex",
       "source": "Edilex, uutiset",
-      "title": "Hovioikeus: Yksipuolisen tuomion jälkeen tehdyt maksut eivät ole peruste tuomion kumoamiselle takaisinsaannissa",
+      "title": "Hovioikeus: Yksipuolisen tuomion jälkeen tehdyt maksut eivät ole peruste tuomion kumoamiselle takaisinsaannissa Hovioikeus katsoi kulutusluottoa koskevassa riidassa, ettei velallisen yksipuolisen tuom",
       "url": "https://www.edilex.fi/uutiset/104686",
       "date": "2026-12-17",
       "keywords": "",
@@ -295,40 +367,6 @@
       "title": "Hovioikeus: Yksipuolisen tuomion antamisesta aiheutuneiden oikeudenkäyntikulujen korvausvelvollisuus",
       "url": "https://www.edilex.fi/uutiset/104663",
       "date": "2026-12-16",
-      "keywords": "",
-      "summary": "",
-      "score": 38,
-      "topics": [
-        "Prosessi ja todistelu"
-      ],
-      "tags": [
-        "tärkeä",
-        "oikeudenkäyn",
-        "oikeudenkäyntikul"
-      ]
-    },
-    {
-      "court": "Edilex",
-      "source": "Edilex, uutiset",
-      "title": "Hovioikeus: Epäselvä vahingonkorvausvaatimus olisi pitänyt käsitellä erillään rikosasiasta",
-      "url": "https://www.edilex.fi/uutiset/104644",
-      "date": "2026-12-16",
-      "keywords": "",
-      "summary": "",
-      "score": 23,
-      "topics": [
-        "Sopimus ja vahingonkorvaus"
-      ],
-      "tags": [
-        "vahingonkorvaus"
-      ]
-    },
-    {
-      "court": "Edilex",
-      "source": "Edilex, uutiset",
-      "title": "Pelkkä oikeudenkäyntikuluvaatimuksen tiedoksianto ei riittänyt – hovioikeus katsoi käräjäoikeuden menetelleen virheellisesti",
-      "url": "https://www.edilex.fi/uutiset/104616",
-      "date": "2026-12-15",
       "keywords": "",
       "summary": "",
       "score": 38,
@@ -485,38 +523,6 @@
       "tags": [
         "oikeudenkäyn",
         "ylimääräinen muutoksenhaku"
-      ]
-    },
-    {
-      "court": "TT",
-      "source": "Työtuomioistuimen ratkaisut",
-      "title": "TT 2026:33",
-      "url": "https://www.tyotuomioistuin.fi/ratkaisut/ratkaisujen-arkisto/tt-202633/",
-      "date": "2026-09-28",
-      "keywords": "Keskituntiansio – Palkkasaatavat – Työehtosopimuksen pakottavuus – Vanhentuminen",
-      "summary": "",
-      "score": 13,
-      "topics": [
-        "Sopimus ja vahingonkorvaus"
-      ],
-      "tags": [
-        "vanhentumin"
-      ]
-    },
-    {
-      "court": "TT",
-      "source": "Työtuomioistuimen ratkaisut",
-      "title": "TT 2026:32",
-      "url": "https://www.tyotuomioistuin.fi/ratkaisut/ratkaisujen-arkisto/1413/",
-      "date": "2026-09-17",
-      "keywords": "Lausuntoasia – Palkkaryhmittely – Työehtosopimuksen tulkinta",
-      "summary": "",
-      "score": 13,
-      "topics": [
-        "Sopimus ja vahingonkorvaus"
-      ],
-      "tags": [
-        "sopimuksen tulkin"
       ]
     },
     {
