@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T12:11:20",
+  "generated": "2026-12-24T12:20:03",
   "window_days": 120,
   "sources": [
     {
@@ -71,7 +71,7 @@
       "name": "Edilex, uutiset",
       "court": "Edilex",
       "ok": true,
-      "fetched": 83,
+      "fetched": 81,
       "error": ""
     },
     {
@@ -221,7 +221,7 @@
     {
       "court": "Edilex",
       "source": "Edilex, uutiset",
-      "title": "Hovioikeus: Autopaikkasopimuksen tulkinta – käyttömaksut ja kurtturuusut",
+      "title": "Hovioikeus: Autopaikkasopimuksen tulkinta – käyttömaksut ja kurtturuusut Hovioikeus katsoi tuomiossa mainituin perustein kuten käräjäoikeus, että autopaikkasopimuksen kohtaa 3 oli sen vakiintunut sove",
       "url": "https://www.edilex.fi/uutiset/104714",
       "date": "2026-12-18",
       "keywords": "",
@@ -232,6 +232,22 @@
       ],
       "tags": [
         "sopimuksen tulkin"
+      ]
+    },
+    {
+      "court": "Edilex",
+      "source": "Edilex, uutiset",
+      "title": "EIT: Yliopiston professoria ei yllytetty väärentämään opiskelijan arvosanoja – oikeudenmukaista oikeudenkäyntiä ei loukattu",
+      "url": "https://www.edilex.fi/uutiset/104727",
+      "date": "2026-12-18",
+      "keywords": "",
+      "summary": "",
+      "score": 23,
+      "topics": [
+        "Prosessi ja todistelu"
+      ],
+      "tags": [
+        "oikeudenkäyn"
       ]
     },
     {
@@ -253,24 +269,6 @@
         "täytäntöönpano",
         "toimivalta",
         "oikeuspaik"
-      ]
-    },
-    {
-      "court": "Edilex",
-      "source": "Edilex, uutiset",
-      "title": "Hovioikeus: Kanteen peruuttaminen ei estä asianosaisten oikeudenkäyntikuluvaatimusten tutkimista",
-      "url": "https://www.edilex.fi/uutiset/104681",
-      "date": "2026-12-17",
-      "keywords": "",
-      "summary": "",
-      "score": 38,
-      "topics": [
-        "Prosessi ja todistelu"
-      ],
-      "tags": [
-        "tärkeä",
-        "oikeudenkäyn",
-        "oikeudenkäyntikul"
       ]
     },
     {
@@ -348,7 +346,7 @@
     {
       "court": "Edilex",
       "source": "Edilex, uutiset",
-      "title": "Hovioikeus: Yksipuolisen tuomion jälkeen tehdyt maksut eivät ole peruste tuomion kumoamiselle takaisinsaannissa Hovioikeus katsoi kulutusluottoa koskevassa riidassa, ettei velallisen yksipuolisen tuom",
+      "title": "Hovioikeus: Yksipuolisen tuomion jälkeen tehdyt maksut eivät ole peruste tuomion kumoamiselle takaisinsaannissa",
       "url": "https://www.edilex.fi/uutiset/104686",
       "date": "2026-12-17",
       "keywords": "",
@@ -364,19 +362,15 @@
     {
       "court": "Edilex",
       "source": "Edilex, uutiset",
-      "title": "Hovioikeus: Yksipuolisen tuomion antamisesta aiheutuneiden oikeudenkäyntikulujen korvausvelvollisuus",
-      "url": "https://www.edilex.fi/uutiset/104663",
-      "date": "2026-12-16",
+      "title": "Hovioikeus: Kulutusluottoriidan sovinto ei merkinnyt kuluttajan voittaneen asiaa kokonaan",
+      "url": "https://www.edilex.fi/uutiset/104687",
+      "date": "2026-12-17",
       "keywords": "",
       "summary": "",
-      "score": 38,
-      "topics": [
-        "Prosessi ja todistelu"
-      ],
+      "score": 23,
+      "topics": [],
       "tags": [
-        "tärkeä",
-        "oikeudenkäyn",
-        "oikeudenkäyntikul"
+        "sovinto"
       ]
     },
     {
