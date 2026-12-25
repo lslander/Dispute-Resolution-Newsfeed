@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T12:20:03",
+  "generated": "2026-12-25T12:04:58",
   "window_days": 120,
   "sources": [
     {
@@ -55,7 +55,7 @@
       "name": "Unionin tuomioistuin (EUT ja unionin yleinen tuomioistuin)",
       "court": "EUT",
       "ok": true,
-      "fetched": 6,
+      "fetched": 5,
       "error": ""
     },
     {
@@ -71,7 +71,7 @@
       "name": "Edilex, uutiset",
       "court": "Edilex",
       "ok": true,
-      "fetched": 81,
+      "fetched": 77,
       "error": ""
     },
     {
@@ -188,7 +188,7 @@
     {
       "court": "Edilex",
       "source": "Edilex, uutiset",
-      "title": "KKO: Kantelun kohteena olevan asian käsittelyssä KKO:ssa ei ollut tapahtunut oikeudenkäyntivirhettä",
+      "title": "KKO: Kantelun kohteena olevan asian käsittelyssä KKO:ssa ei ollut tapahtunut oikeudenkäyntivirhettä Korkein oikeus oli ratkaisussaan ottanut huomioon Euroopan unionin tuomioistuimen tuomion, joka oli ",
       "url": "https://www.edilex.fi/uutiset/104787",
       "date": "2026-12-21",
       "keywords": "",
@@ -248,27 +248,6 @@
       ],
       "tags": [
         "oikeudenkäyn"
-      ]
-    },
-    {
-      "court": "EUT",
-      "source": "Unionin tuomioistuin (EUT ja unionin yleinen tuomioistuin)",
-      "title": "C-799/24 Babcock Montajes S.A. vastaan Kanadevia Inova Steinmüller GmbH (tuomio)",
-      "url": "https://eur-lex.europa.eu/legal-content/FI/TXT/?uri=CELEX:62024CJ0799",
-      "date": "2026-12-17",
-      "keywords": "Ennakkoratkaisupyyntö – Oikeudellinen yhteistyö siviili- ja kauppaoikeuden alalla – Tuomioistuimen toimivalta sekä tuomioiden tunnustaminen ja täytäntöönpano siviili- ja kauppaoikeuden alalla – Asetus (EU) N:o 1215/2012 – Tuomion käsite – 2 artiklan a alakohta – Tunnustettava tuomio – 36 artiklan 1 kohta – Jäsenvaltion tuomioistuimen välipäätös, jolla se oikeuspaikkasopimuksen vastaisesti toteaa olevansa kansainvälisesti toimivaltainen – 25 artiklan 1 kohta – Vireilläolovaikutus – 29 artiklan 1 ja 3 kohta – 31 artiklan 2 kohta – Tuomioistuinratkaisujen tunnustaminen – 45 artikla – Tunnustamise",
-      "summary": "ECLI:EU:C:2026:1126",
-      "score": 42,
-      "topics": [
-        "Prosessi ja todistelu",
-        "Täytäntöönpano ja turvaamistoimet",
-        "Rajat ylittävät riidat"
-      ],
-      "tags": [
-        "vireilläolo",
-        "täytäntöönpano",
-        "toimivalta",
-        "oikeuspaik"
       ]
     },
     {
@@ -357,20 +336,6 @@
       ],
       "tags": [
         "takaisinsaan"
-      ]
-    },
-    {
-      "court": "Edilex",
-      "source": "Edilex, uutiset",
-      "title": "Hovioikeus: Kulutusluottoriidan sovinto ei merkinnyt kuluttajan voittaneen asiaa kokonaan",
-      "url": "https://www.edilex.fi/uutiset/104687",
-      "date": "2026-12-17",
-      "keywords": "",
-      "summary": "",
-      "score": 23,
-      "topics": [],
-      "tags": [
-        "sovinto"
       ]
     },
     {
@@ -517,6 +482,20 @@
       "tags": [
         "oikeudenkäyn",
         "ylimääräinen muutoksenhaku"
+      ]
+    },
+    {
+      "court": "EUT",
+      "source": "Unionin tuomioistuin (EUT ja unionin yleinen tuomioistuin)",
+      "title": "C-900/24 SVB – Neues Schweizer Viertel Betriebs + Service GmbH & Co. KG vastaan Glarner Straße 5 GbR (tuomio)",
+      "url": "https://eur-lex.europa.eu/legal-content/FI/TXT/?uri=CELEX:62024CJ0900_SUM",
+      "date": "2026-09-24",
+      "keywords": "Ennakkoratkaisupyyntö – Kuluttajansuoja – Direktiivi 93/13/ETY – Kuluttajasopimusten kohtuuttomat ehdot – 1 artiklan 2 kohta – Pakottavien lakien tai asetusten käsite – 6 artikla – Sopimusehdon kohtuuttomaksi toteamisen vaikutukset – Sopimuksen olemassaolo ilman kohtuuttomia ehtoja – Dispositiivisten kansallisten säännösten käsite – 7 artiklan 1 kohta – Kansallisen tuomioistuimen toimivalta korjata kohtuuttoman ehdon poistamisen seuraukset – Edellytykset – Monivuotisessa energiantoimitussopimuksessa olevat kohtuuttomat hinnanmuutosehdot – Elinkeinonharjoittajan mahdollisuus korvata yksipuolise",
+      "summary": "ECLI:EU:C:2026:784",
+      "score": 33,
+      "topics": [],
+      "tags": [
+        "toimivalta"
       ]
     },
     {
