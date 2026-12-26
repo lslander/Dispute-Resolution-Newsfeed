@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T12:04:58",
+  "generated": "2026-12-26T11:36:30",
   "window_days": 120,
   "sources": [
     {
@@ -55,7 +55,7 @@
       "name": "Unionin tuomioistuin (EUT ja unionin yleinen tuomioistuin)",
       "court": "EUT",
       "ok": true,
-      "fetched": 5,
+      "fetched": 6,
       "error": ""
     },
     {
@@ -71,7 +71,7 @@
       "name": "Edilex, uutiset",
       "court": "Edilex",
       "ok": true,
-      "fetched": 77,
+      "fetched": 73,
       "error": ""
     },
     {
@@ -221,7 +221,7 @@
     {
       "court": "Edilex",
       "source": "Edilex, uutiset",
-      "title": "Hovioikeus: Autopaikkasopimuksen tulkinta – käyttömaksut ja kurtturuusut Hovioikeus katsoi tuomiossa mainituin perustein kuten käräjäoikeus, että autopaikkasopimuksen kohtaa 3 oli sen vakiintunut sove",
+      "title": "Hovioikeus: Autopaikkasopimuksen tulkinta – käyttömaksut ja kurtturuusut",
       "url": "https://www.edilex.fi/uutiset/104714",
       "date": "2026-12-18",
       "keywords": "",
@@ -235,19 +235,24 @@
       ]
     },
     {
-      "court": "Edilex",
-      "source": "Edilex, uutiset",
-      "title": "EIT: Yliopiston professoria ei yllytetty väärentämään opiskelijan arvosanoja – oikeudenmukaista oikeudenkäyntiä ei loukattu",
-      "url": "https://www.edilex.fi/uutiset/104727",
-      "date": "2026-12-18",
-      "keywords": "",
-      "summary": "",
-      "score": 23,
+      "court": "EUT",
+      "source": "Unionin tuomioistuin (EUT ja unionin yleinen tuomioistuin)",
+      "title": "C-799/24 Babcock Montajes S.A. vastaan Kanadevia Inova Steinmüller GmbH (tuomio)",
+      "url": "https://eur-lex.europa.eu/legal-content/FI/TXT/?uri=CELEX:62024CJ0799",
+      "date": "2026-12-17",
+      "keywords": "Ennakkoratkaisupyyntö – Oikeudellinen yhteistyö siviili- ja kauppaoikeuden alalla – Tuomioistuimen toimivalta sekä tuomioiden tunnustaminen ja täytäntöönpano siviili- ja kauppaoikeuden alalla – Asetus (EU) N:o 1215/2012 – Tuomion käsite – 2 artiklan a alakohta – Tunnustettava tuomio – 36 artiklan 1 kohta – Jäsenvaltion tuomioistuimen välipäätös, jolla se oikeuspaikkasopimuksen vastaisesti toteaa olevansa kansainvälisesti toimivaltainen – 25 artiklan 1 kohta – Vireilläolovaikutus – 29 artiklan 1 ja 3 kohta – 31 artiklan 2 kohta – Tuomioistuinratkaisujen tunnustaminen – 45 artikla – Tunnustamise",
+      "summary": "ECLI:EU:C:2026:1126",
+      "score": 42,
       "topics": [
-        "Prosessi ja todistelu"
+        "Prosessi ja todistelu",
+        "Täytäntöönpano ja turvaamistoimet",
+        "Rajat ylittävät riidat"
       ],
       "tags": [
-        "oikeudenkäyn"
+        "vireilläolo",
+        "täytäntöönpano",
+        "toimivalta",
+        "oikeuspaik"
       ]
     },
     {
@@ -320,22 +325,6 @@
         "tärkeä",
         "oikeudenkäyn",
         "oikeudenkäyntikul"
-      ]
-    },
-    {
-      "court": "Edilex",
-      "source": "Edilex, uutiset",
-      "title": "Hovioikeus: Yksipuolisen tuomion jälkeen tehdyt maksut eivät ole peruste tuomion kumoamiselle takaisinsaannissa",
-      "url": "https://www.edilex.fi/uutiset/104686",
-      "date": "2026-12-17",
-      "keywords": "",
-      "summary": "",
-      "score": 23,
-      "topics": [
-        "Täytäntöönpano ja turvaamistoimet"
-      ],
-      "tags": [
-        "takaisinsaan"
       ]
     },
     {
@@ -485,20 +474,6 @@
       ]
     },
     {
-      "court": "EUT",
-      "source": "Unionin tuomioistuin (EUT ja unionin yleinen tuomioistuin)",
-      "title": "C-900/24 SVB – Neues Schweizer Viertel Betriebs + Service GmbH & Co. KG vastaan Glarner Straße 5 GbR (tuomio)",
-      "url": "https://eur-lex.europa.eu/legal-content/FI/TXT/?uri=CELEX:62024CJ0900_SUM",
-      "date": "2026-09-24",
-      "keywords": "Ennakkoratkaisupyyntö – Kuluttajansuoja – Direktiivi 93/13/ETY – Kuluttajasopimusten kohtuuttomat ehdot – 1 artiklan 2 kohta – Pakottavien lakien tai asetusten käsite – 6 artikla – Sopimusehdon kohtuuttomaksi toteamisen vaikutukset – Sopimuksen olemassaolo ilman kohtuuttomia ehtoja – Dispositiivisten kansallisten säännösten käsite – 7 artiklan 1 kohta – Kansallisen tuomioistuimen toimivalta korjata kohtuuttoman ehdon poistamisen seuraukset – Edellytykset – Monivuotisessa energiantoimitussopimuksessa olevat kohtuuttomat hinnanmuutosehdot – Elinkeinonharjoittajan mahdollisuus korvata yksipuolise",
-      "summary": "ECLI:EU:C:2026:784",
-      "score": 33,
-      "topics": [],
-      "tags": [
-        "toimivalta"
-      ]
-    },
-    {
       "court": "Hovioikeus",
       "source": "Hovioikeuksien ratkaisut",
       "title": "HelHO:2026:8",
@@ -512,36 +487,6 @@
       ],
       "tags": [
         "oikeudenkäyn"
-      ]
-    },
-    {
-      "court": "Hovioikeus",
-      "source": "Hovioikeuksien ratkaisut",
-      "title": "VaaHO:2026:5",
-      "url": "https://www.tuomioistuimet.fi/ratkaisut/vaaho20265/",
-      "date": "2026-08-27",
-      "keywords": "Seksuaalirikos, Raiskaus, Todistelu, Näytön arviointi",
-      "summary": "",
-      "score": 23,
-      "topics": [
-        "Prosessi ja todistelu"
-      ],
-      "tags": [
-        "todistel"
-      ]
-    },
-    {
-      "court": "Hovioikeus",
-      "source": "Hovioikeuksien ratkaisut",
-      "title": "HelHO:2026:9",
-      "url": "https://www.tuomioistuimet.fi/ratkaisut/helho20269/",
-      "date": "2026-08-27",
-      "keywords": "Kansainvälinen prosessioikeus – Yhdistyneiden Kansakuntien merioikeusyleissopimus, Tuomioistuimen toimivalta, Rikosoikeuden soveltamisala – Suomen rikosoikeuden alueellinen ulottuvuus",
-      "summary": "",
-      "score": 23,
-      "topics": [],
-      "tags": [
-        "toimivalta"
       ]
     }
   ]
