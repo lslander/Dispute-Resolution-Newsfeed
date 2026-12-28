@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-27T11:42:59",
+  "generated": "2026-12-28T14:08:38",
   "window_days": 120,
   "sources": [
     {
       "id": "kko-ratkaisut",
       "name": "Korkeimman oikeuden ennakkopäätökset",
       "court": "KKO",
-      "ok": true,
-      "fetched": 15,
-      "error": ""
+      "ok": false,
+      "fetched": 0,
+      "error": "valitsin '.content-lift' ei löytänyt yhtään korttia, sivun rakenne on todennäköisesti muuttunut"
     },
     {
       "id": "hovi-ratkaisut",
@@ -30,24 +30,24 @@
       "id": "tt-ratkaisut",
       "name": "Työtuomioistuimen ratkaisut",
       "court": "TT",
-      "ok": true,
-      "fetched": 15,
-      "error": ""
+      "ok": false,
+      "fetched": 0,
+      "error": "valitsin '.content-lift' ei löytänyt yhtään korttia, sivun rakenne on todennäköisesti muuttunut"
     },
     {
       "id": "vako-ratkaisut",
       "name": "Vakuutusoikeuden ratkaisut",
       "court": "VakO",
-      "ok": true,
-      "fetched": 15,
-      "error": ""
+      "ok": false,
+      "fetched": 0,
+      "error": "valitsin '.content-lift' ei löytänyt yhtään korttia, sivun rakenne on todennäköisesti muuttunut"
     },
     {
       "id": "tuomioistuimet",
       "name": "Tuomioistuinlaitos",
       "court": "Tuomioistuimet",
       "ok": true,
-      "fetched": 30,
+      "fetched": 0,
       "error": ""
     },
     {
@@ -55,7 +55,7 @@
       "name": "Unionin tuomioistuin (EUT ja unionin yleinen tuomioistuin)",
       "court": "EUT",
       "ok": true,
-      "fetched": 2,
+      "fetched": 7,
       "error": ""
     },
     {
@@ -71,7 +71,7 @@
       "name": "Edilex, uutiset",
       "court": "Edilex",
       "ok": true,
-      "fetched": 72,
+      "fetched": 68,
       "error": ""
     },
     {
@@ -87,7 +87,71 @@
     {
       "court": "Edilex",
       "source": "Edilex, uutiset",
-      "title": "Hovioikeus kumosi ja palautti käräjäoikeuden tutkimattajättämispäätöksen: Kanteenmuutoskielto, oikeuspaikkasopimuksen kohtuullisuus, aiempi ulkomainen tuomio ja Suomen tuomioistuimen toimivalta Asiass",
+      "title": "Velallisen ei näytetty pitkittäneen oikeusprosessia – hovioikeus korotti kuluttajaluottoriidan oikeudenkäyntikulujen korvausta Hovioikeus korotti velallisen hyväksi tuomitut oikeudenkäyntikulut 4 742 ",
+      "url": "https://www.edilex.fi/uutiset/104883",
+      "date": "2026-12-28",
+      "keywords": "",
+      "summary": "",
+      "score": 38,
+      "topics": [
+        "Prosessi ja todistelu"
+      ],
+      "tags": [
+        "tärkeä",
+        "oikeudenkäyn",
+        "oikeudenkäyntikul"
+      ]
+    },
+    {
+      "court": "Edilex",
+      "source": "Edilex, uutiset",
+      "title": "Hovioikeus kumosi ja palautti käräjäoikeuden tutkimattajättämispäätöksen: KO on toimivaltainen tutkimaan lahjakirjan määräyksiä koskevan vahvistuskanteen Hovioikeus totesi muun muassa, että vahvistusk",
+      "url": "https://www.edilex.fi/uutiset/104886",
+      "date": "2026-12-28",
+      "keywords": "",
+      "summary": "",
+      "score": 23,
+      "topics": [
+        "Prosessi ja todistelu"
+      ],
+      "tags": [
+        "toimivalta"
+      ]
+    },
+    {
+      "court": "Edilex",
+      "source": "Edilex, uutiset",
+      "title": "Hovioikeus palautti vahingonkorvausasian käräjäoikeuteen uudelleen käsiteltäväksi B:n oli katsottava noudattaneen hänelle annettua kehotusta täydentää hakemustaan eikä haastehakemuksen voitu sen täyde",
+      "url": "https://www.edilex.fi/uutiset/104888",
+      "date": "2026-12-28",
+      "keywords": "",
+      "summary": "",
+      "score": 23,
+      "topics": [
+        "Sopimus ja vahingonkorvaus"
+      ],
+      "tags": [
+        "vahingonkorvaus"
+      ]
+    },
+    {
+      "court": "Edilex",
+      "source": "Edilex, uutiset",
+      "title": "Hallinto-oikeus: Sosiaalityöntekijäopiskelijalla ei ollut toimivaltaa päättää lapsen liikkumisvapauden rajoittamisesta",
+      "url": "https://www.edilex.fi/uutiset/104890",
+      "date": "2026-12-28",
+      "keywords": "",
+      "summary": "",
+      "score": 23,
+      "topics": [],
+      "tags": [
+        "toimivalta"
+      ]
+    },
+    {
+      "court": "Edilex",
+      "source": "Edilex, uutiset",
+      "title": "Hovioikeus kumosi ja palautti käräjäoikeuden tutkimattajättämispäätöksen: Kanteenmuutoskielto, oikeuspaikkasopimuksen kohtuullisuus, aiempi ulkomainen tuomio ja Suomen tuomioistuimen toimivalta",
       "url": "https://www.edilex.fi/uutiset/104851",
       "date": "2026-12-23",
       "keywords": "",
@@ -100,22 +164,6 @@
       "tags": [
         "toimivalta",
         "oikeuspaik"
-      ]
-    },
-    {
-      "court": "TT",
-      "source": "Työtuomioistuimen ratkaisut",
-      "title": "TT 2026:47",
-      "url": "https://www.tyotuomioistuin.fi/ratkaisut/ratkaisujen-arkisto/tt-202647/",
-      "date": "2026-12-23",
-      "keywords": "Työehtosopimuksen tulkinta – Viikkolepo",
-      "summary": "",
-      "score": 13,
-      "topics": [
-        "Sopimus ja vahingonkorvaus"
-      ],
-      "tags": [
-        "sopimuksen tulkin"
       ]
     },
     {
@@ -137,22 +185,6 @@
       ]
     },
     {
-      "court": "KKO",
-      "source": "Korkeimman oikeuden ennakkopäätökset",
-      "title": "KKO:2026:96",
-      "url": "https://www.korkeinoikeus.fi/ennakkopaatokset/ennakkopaatokset-vuosittain/kko202696/",
-      "date": "2026-12-22",
-      "keywords": "Oikeudenkäyntiasiamies – Esteellisyys, Esiintymiskielto",
-      "summary": "",
-      "score": 33,
-      "topics": [
-        "Prosessi ja todistelu"
-      ],
-      "tags": [
-        "oikeudenkäyn"
-      ]
-    },
-    {
       "court": "Edilex",
       "source": "Edilex, uutiset",
       "title": "Hovioikeus: Yksipuolisen tuomion jälkeen tehtyjä velanlyhennyksiä ei huomioida takaisinsaannissa",
@@ -166,39 +198,6 @@
       ],
       "tags": [
         "takaisinsaan"
-      ]
-    },
-    {
-      "court": "KKO",
-      "source": "Korkeimman oikeuden ennakkopäätökset",
-      "title": "KKO:2026:95",
-      "url": "https://www.korkeinoikeus.fi/ennakkopaatokset/ennakkopaatokset-vuosittain/kko202695/",
-      "date": "2026-12-21",
-      "keywords": "Ylimääräinen muutoksenhaku – Kantelu, Oikeudenkäyntimenettely – Asianosaisen kuuleminen",
-      "summary": "",
-      "score": 36,
-      "topics": [
-        "Prosessi ja todistelu"
-      ],
-      "tags": [
-        "oikeudenkäyn",
-        "ylimääräinen muutoksenhaku"
-      ]
-    },
-    {
-      "court": "Edilex",
-      "source": "Edilex, uutiset",
-      "title": "KKO: Kantelun kohteena olevan asian käsittelyssä KKO:ssa ei ollut tapahtunut oikeudenkäyntivirhettä Korkein oikeus oli ratkaisussaan ottanut huomioon Euroopan unionin tuomioistuimen tuomion, joka oli ",
-      "url": "https://www.edilex.fi/uutiset/104787",
-      "date": "2026-12-21",
-      "keywords": "",
-      "summary": "",
-      "score": 23,
-      "topics": [
-        "Prosessi ja todistelu"
-      ],
-      "tags": [
-        "oikeudenkäyn"
       ]
     },
     {
@@ -219,164 +218,6 @@
       ]
     },
     {
-      "court": "Edilex",
-      "source": "Edilex, uutiset",
-      "title": "Hovioikeus: Autopaikkasopimuksen tulkinta – käyttömaksut ja kurtturuusut",
-      "url": "https://www.edilex.fi/uutiset/104714",
-      "date": "2026-12-18",
-      "keywords": "",
-      "summary": "",
-      "score": 23,
-      "topics": [
-        "Sopimus ja vahingonkorvaus"
-      ],
-      "tags": [
-        "sopimuksen tulkin"
-      ]
-    },
-    {
-      "court": "TT",
-      "source": "Työtuomioistuimen ratkaisut",
-      "title": "TT 2026:43",
-      "url": "https://www.tyotuomioistuin.fi/ratkaisut/ratkaisujen-arkisto/tt-202643/",
-      "date": "2026-12-17",
-      "keywords": "Oikeudenkäyntikulut – Työehtosopimuksen tieten rikkominen – Vahvuuslaskenta – Valvontavelvollisuus",
-      "summary": "",
-      "score": 28,
-      "topics": [
-        "Prosessi ja todistelu"
-      ],
-      "tags": [
-        "tärkeä",
-        "oikeudenkäyn",
-        "oikeudenkäyntikul"
-      ]
-    },
-    {
-      "court": "TT",
-      "source": "Työtuomioistuimen ratkaisut",
-      "title": "TT 2026:42",
-      "url": "https://www.tyotuomioistuin.fi/ratkaisut/ratkaisujen-arkisto/tt-202642/",
-      "date": "2026-12-17",
-      "keywords": "Oikeudenkäyntikulut – Työehtosopimuksen tieten rikkominen – Vahvuuslaskenta",
-      "summary": "",
-      "score": 28,
-      "topics": [
-        "Prosessi ja todistelu"
-      ],
-      "tags": [
-        "tärkeä",
-        "oikeudenkäyn",
-        "oikeudenkäyntikul"
-      ]
-    },
-    {
-      "court": "TT",
-      "source": "Työtuomioistuimen ratkaisut",
-      "title": "TT 2026:41",
-      "url": "https://www.tyotuomioistuin.fi/ratkaisut/ratkaisujen-arkisto/tt-202641/",
-      "date": "2026-12-17",
-      "keywords": "Oikeudenkäyntikulut – Työehtosopimuksen tieten rikkominen – Vahvuuslaskenta",
-      "summary": "",
-      "score": 28,
-      "topics": [
-        "Prosessi ja todistelu"
-      ],
-      "tags": [
-        "tärkeä",
-        "oikeudenkäyn",
-        "oikeudenkäyntikul"
-      ]
-    },
-    {
-      "court": "TT",
-      "source": "Työtuomioistuimen ratkaisut",
-      "title": "TT 2026:40",
-      "url": "https://www.tyotuomioistuin.fi/ratkaisut/ratkaisujen-arkisto/tt-202640/",
-      "date": "2026-12-17",
-      "keywords": "Oikeudenkäyntikulut – Työehtosopimuksen tieten rikkominen – Vahvuuslaskenta – Valvontavelvollisuus",
-      "summary": "",
-      "score": 28,
-      "topics": [
-        "Prosessi ja todistelu"
-      ],
-      "tags": [
-        "tärkeä",
-        "oikeudenkäyn",
-        "oikeudenkäyntikul"
-      ]
-    },
-    {
-      "court": "EUT",
-      "source": "Unionin tuomioistuin (EUT ja unionin yleinen tuomioistuin)",
-      "title": "C-773/25 GL vastaan Zurich Insurance PLC (tuomio)",
-      "url": "https://eur-lex.europa.eu/legal-content/FI/TXT/?uri=CELEX:62025CJ0773",
-      "date": "2026-12-10",
-      "keywords": "Ennakkoratkaisupyyntö – Vapauden, turvallisuuden ja oikeuden alue – Oikeudellinen yhteistyö yksityisoikeudellisissa asioissa – Tuomioistuimen toimivalta sekä tuomioiden tunnustaminen ja täytäntöönpano siviili- ja kauppaoikeuden alalla – Lugano II ‑yleissopimus – 22 artiklan 5 kohta – Tuomioiden täytäntöönpano – Sen valtion, jossa täytäntöönpano on tapahtuva tai tapahtunut, tuomioistuinten yksinomainen toimivalta – Soveltamisala – Täytäntöönpanokelpoinen oikeudenkäyntikulujen vahvistamista koskeva määräys, joka on annettu tietyssä valtiossa maksukyvyttömän oikeushenkilön osalta – Kyseisen oikeu",
-      "summary": "ECLI:EU:C:2026:1106",
-      "score": 54,
-      "topics": [
-        "Prosessi ja todistelu",
-        "Täytäntöönpano ja turvaamistoimet"
-      ],
-      "tags": [
-        "tärkeä",
-        "oikeudenkäyn",
-        "oikeudenkäyntikul",
-        "täytäntöönpano",
-        "toimivalta"
-      ]
-    },
-    {
-      "court": "KKO",
-      "source": "Korkeimman oikeuden ennakkopäätökset",
-      "title": "KKO:2026:89",
-      "url": "https://www.korkeinoikeus.fi/ennakkopaatokset/ennakkopaatokset-vuosittain/kko202689/",
-      "date": "2026-12-10",
-      "keywords": "Oikeusvoima – Syyte, Ne bis in idem, Huumausainerikos – Törkeä huumausainerikos",
-      "summary": "",
-      "score": 45,
-      "topics": [
-        "Prosessi ja todistelu"
-      ],
-      "tags": [
-        "tärkeä",
-        "oikeusvoim"
-      ]
-    },
-    {
-      "court": "TT",
-      "source": "Työtuomioistuimen ratkaisut",
-      "title": "TT 2026:39",
-      "url": "https://www.tyotuomioistuin.fi/ratkaisut/ratkaisujen-arkisto/tt-202639/",
-      "date": "2026-12-09",
-      "keywords": "Koulutuslisä – Palkkaus – Työehtosopimuksen tulkinta",
-      "summary": "",
-      "score": 13,
-      "topics": [
-        "Sopimus ja vahingonkorvaus"
-      ],
-      "tags": [
-        "sopimuksen tulkin"
-      ]
-    },
-    {
-      "court": "KKO",
-      "source": "Korkeimman oikeuden ennakkopäätökset",
-      "title": "KKO:2026:86",
-      "url": "https://www.korkeinoikeus.fi/ennakkopaatokset/ennakkopaatokset-vuosittain/kko202686/",
-      "date": "2026-12-04",
-      "keywords": "Pakkokeino – Etsintä, Oikeudenkäyntimenettely",
-      "summary": "",
-      "score": 33,
-      "topics": [
-        "Prosessi ja todistelu"
-      ],
-      "tags": [
-        "oikeudenkäyn"
-      ]
-    },
-    {
       "court": "Asianajajaliitto",
       "source": "Suomen Asianajajaliitto",
       "title": "Oikeudenkäyntien pitkä kesto on Suomen häpeäpilkku, sanoo asianajaja Riitta Leppiniemi Advokaatissa. Käsittelyssä myös asianajotoimistojen varautuminen kriiseihin ja tulevien juristien esiintymistaidot.",
@@ -393,35 +234,23 @@
       ]
     },
     {
-      "court": "KKO",
-      "source": "Korkeimman oikeuden ennakkopäätökset",
-      "title": "KKO:2026:85",
-      "url": "https://www.korkeinoikeus.fi/ennakkopaatokset/ennakkopaatokset-vuosittain/kko202685/",
-      "date": "2026-12-01",
-      "keywords": "Vahingonkorvaus – Korvattava vahinko – Kärsimys",
-      "summary": "",
-      "score": 33,
+      "court": "EUT",
+      "source": "Unionin tuomioistuin (EUT ja unionin yleinen tuomioistuin)",
+      "title": "C-515/25 NL vastaan WizzAir Hungary (tuomio)",
+      "url": "https://eur-lex.europa.eu/legal-content/FI/TXT/?uri=CELEX:62025CJ0515",
+      "date": "2026-11-26",
+      "keywords": "Ennakkoratkaisupyyntö – Oikeudellinen yhteistyö yksityisoikeudellisissa asioissa – Tuomioistuimen toimivalta sekä tuomioiden tunnustaminen ja täytäntöönpano siviili- ja kauppaoikeuden alalla – Asetus (EU) N:o 1215/2012 – 5 artiklan 1 kohta – 7 artiklan 1 kohdan a alakohta ja 5 kohta – Korvaus viivästyneestä lennosta – Kansallinen maksamismääräysmenettely – Maksamismääräyksen antamista koskevat kansalliset edellytykset – Velallisen kotipaikka kyseisessä jäsenvaltiossa – Velallisen vastustuksesta seuraava oikeudenkäyntimenettely – Pätevyyden liitännäinen tutkiminen – Erityinen toimivalta – Sivul",
+      "summary": "ECLI:EU:C:2026:1030",
+      "score": 39,
       "topics": [
-        "Sopimus ja vahingonkorvaus"
+        "Prosessi ja todistelu",
+        "Täytäntöönpano ja turvaamistoimet",
+        "Rajat ylittävät riidat"
       ],
       "tags": [
-        "vahingonkorvaus"
-      ]
-    },
-    {
-      "court": "KKO",
-      "source": "Korkeimman oikeuden ennakkopäätökset",
-      "title": "KKO:2026:84",
-      "url": "https://www.korkeinoikeus.fi/ennakkopaatokset/ennakkopaatokset-vuosittain/kko202684/",
-      "date": "2026-11-25",
-      "keywords": "Vahingonkorvaus , Syyttömästi vangitun korvaus",
-      "summary": "",
-      "score": 33,
-      "topics": [
-        "Sopimus ja vahingonkorvaus"
-      ],
-      "tags": [
-        "vahingonkorvaus"
+        "oikeudenkäyn",
+        "täytäntöönpano",
+        "toimivalta"
       ]
     },
     {
