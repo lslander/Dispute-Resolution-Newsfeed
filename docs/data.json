@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T13:27:03",
+  "generated": "2026-12-30T12:44:37",
   "window_days": 120,
   "sources": [
     {
@@ -71,7 +71,7 @@
       "name": "Edilex, uutiset",
       "court": "Edilex",
       "ok": true,
-      "fetched": 70,
+      "fetched": 60,
       "error": ""
     },
     {
@@ -101,7 +101,7 @@
     {
       "court": "Edilex",
       "source": "Edilex, uutiset",
-      "title": "Hovioikeus: Käräjänotaarilla oli poikkeuksellisesti oikeus kannella antamastaan lainvoimaisesta avioeropäätöksestä Hovioikeus katsoi, että käräjänotaarilla oli oikeus kannella ratkaisemastaan avioeroa",
+      "title": "Hovioikeus: Käräjänotaarilla oli poikkeuksellisesti oikeus kannella antamastaan lainvoimaisesta avioeropäätöksestä",
       "url": "https://www.edilex.fi/uutiset/104898",
       "date": "2026-12-29",
       "keywords": "",
@@ -135,7 +135,7 @@
     {
       "court": "Edilex",
       "source": "Edilex, uutiset",
-      "title": "Hovioikeus kumosi ja palautti käräjäoikeuden tutkimattajättämispäätöksen: KO on toimivaltainen tutkimaan lahjakirjan määräyksiä koskevan vahvistuskanteen Hovioikeus totesi muun muassa, että vahvistusk",
+      "title": "Hovioikeus kumosi ja palautti käräjäoikeuden tutkimattajättämispäätöksen: KO on toimivaltainen tutkimaan lahjakirjan määräyksiä koskevan vahvistuskanteen",
       "url": "https://www.edilex.fi/uutiset/104886",
       "date": "2026-12-28",
       "keywords": "",
@@ -448,22 +448,6 @@
       "keywords": "Pakkokeino – Etsintä, Oikeudenkäyntimenettely",
       "summary": "",
       "score": 33,
-      "topics": [
-        "Prosessi ja todistelu"
-      ],
-      "tags": [
-        "oikeudenkäyn"
-      ]
-    },
-    {
-      "court": "Asianajajaliitto",
-      "source": "Suomen Asianajajaliitto",
-      "title": "Oikeudenkäyntien pitkä kesto on Suomen häpeäpilkku, sanoo asianajaja Riitta Leppiniemi Advokaatissa. Käsittelyssä myös asianajotoimistojen varautuminen kriiseihin ja tulevien juristien esiintymistaidot.",
-      "url": "https://asianajajat.fi/2026/12/02/oikeudenkayntien-pitka-kesto-on-suomen-hapeapilkku-sanoo-asianajaja-riitta-leppiniemi-advokaatissa-kasittelyssa-myos-asianajotoimistojen-varautuminen-kriiseihin-ja-tulevien-juristien-esiintymistaido/",
-      "date": "2026-12-02",
-      "keywords": "",
-      "summary": "Artikkeli  julkaistiin ensimmäisen kerran Suomen Asianajajat .",
-      "score": 13,
       "topics": [
         "Prosessi ja todistelu"
       ],
