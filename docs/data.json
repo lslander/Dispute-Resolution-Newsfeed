@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T12:44:37",
+  "generated": "2026-12-31T13:02:52",
   "window_days": 120,
   "sources": [
     {
@@ -71,31 +71,53 @@
       "name": "Edilex, uutiset",
       "court": "Edilex",
       "ok": true,
-      "fetched": 60,
+      "fetched": 62,
       "error": ""
     },
     {
       "id": "asianajajat",
       "name": "Suomen Asianajajaliitto",
       "court": "Asianajajaliitto",
-      "ok": true,
-      "fetched": 10,
-      "error": ""
+      "ok": false,
+      "fetched": 0,
+      "error": "HTTPSConnectionPool(host='asianajajat.fi', port=443): Max retries exceeded with url: /feed/ (Caused by NewConnectionError(\"HTTPSConnection(host='asianajajat.fi', port=443): Failed to establish a new c"
     }
   ],
   "items": [
     {
       "court": "Edilex",
       "source": "Edilex, uutiset",
-      "title": "Hovioikeus: Käräjäsihteeri sai jättää avioeroasian sillensä, mutta päätös oli virheellinen Hovioikeus katsoi, että käräjäsihteerillä oli toimivalta jättää avioeroasia sillensä, vaikka tuomioistuinlais",
-      "url": "https://www.edilex.fi/uutiset/104902",
-      "date": "2026-12-29",
+      "title": "Hovioikeus: Lievästä pahoinpitelystä tuomittu ei ollut velvollinen korvaamaan asianomistajan oikeudenkäyntikuluja Hovioikeus katsoi, ettei lievästä pahoinpitelystä tuomitun vastaajan tarvinnut korvata",
+      "url": "https://www.edilex.fi/uutiset/104913",
+      "date": "2026-12-31",
       "keywords": "",
       "summary": "",
-      "score": 23,
-      "topics": [],
+      "score": 38,
+      "topics": [
+        "Prosessi ja todistelu"
+      ],
       "tags": [
-        "toimivalta"
+        "tärkeä",
+        "oikeudenkäyn",
+        "oikeudenkäyntikul"
+      ]
+    },
+    {
+      "court": "Edilex",
+      "source": "Edilex, uutiset",
+      "title": "Hovioikeus alensi perintäyhtiön oikeudenkäyntikulut 2 587,50 eurosta 480 euroon – oman lakimiehen tuntiveloitukseksi hyväksyttiin 80 euroa Hovioikeus alensi perintäyhtiölle käräjäoikeudessa tuomitut o",
+      "url": "https://www.edilex.fi/uutiset/104912",
+      "date": "2026-12-31",
+      "keywords": "",
+      "summary": "",
+      "score": 38,
+      "topics": [
+        "Prosessi ja todistelu"
+      ],
+      "tags": [
+        "tärkeä",
+        "oikeudenkäyn",
+        "oikeudenkäyntikul"
       ]
     },
     {
@@ -213,24 +235,6 @@
       ]
     },
     {
-      "court": "Edilex",
-      "source": "Edilex, uutiset",
-      "title": "Luottoyhtiön yli 8 000 euron saatava sovittiin 1 352 euroon – hovioikeus ei muuttanut oikeudenkäyntikuluratkaisua",
-      "url": "https://www.edilex.fi/uutiset/104845",
-      "date": "2026-12-22",
-      "keywords": "",
-      "summary": "",
-      "score": 38,
-      "topics": [
-        "Prosessi ja todistelu"
-      ],
-      "tags": [
-        "tärkeä",
-        "oikeudenkäyn",
-        "oikeudenkäyntikul"
-      ]
-    },
-    {
       "court": "KKO",
       "source": "Korkeimman oikeuden ennakkopäätökset",
       "title": "KKO:2026:96",
@@ -314,27 +318,6 @@
       ]
     },
     {
-      "court": "EUT",
-      "source": "Unionin tuomioistuin (EUT ja unionin yleinen tuomioistuin)",
-      "title": "C-799/24 Babcock Montajes S.A. vastaan Kanadevia Inova Steinmüller GmbH (tuomio)",
-      "url": "https://eur-lex.europa.eu/legal-content/FI/TXT/?uri=CELEX:62024CJ0799",
-      "date": "2026-12-17",
-      "keywords": "Ennakkoratkaisupyyntö – Oikeudellinen yhteistyö siviili- ja kauppaoikeuden alalla – Tuomioistuimen toimivalta sekä tuomioiden tunnustaminen ja täytäntöönpano siviili- ja kauppaoikeuden alalla – Asetus (EU) N:o 1215/2012 – Tuomion käsite – 2 artiklan a alakohta – Tunnustettava tuomio – 36 artiklan 1 kohta – Jäsenvaltion tuomioistuimen välipäätös, jolla se oikeuspaikkasopimuksen vastaisesti toteaa olevansa kansainvälisesti toimivaltainen – 25 artiklan 1 kohta – Vireilläolovaikutus – 29 artiklan 1 ja 3 kohta – 31 artiklan 2 kohta – Tuomioistuinratkaisujen tunnustaminen – 45 artikla – Tunnustamise",
-      "summary": "ECLI:EU:C:2026:1126",
-      "score": 42,
-      "topics": [
-        "Prosessi ja todistelu",
-        "Täytäntöönpano ja turvaamistoimet",
-        "Rajat ylittävät riidat"
-      ],
-      "tags": [
-        "vireilläolo",
-        "täytäntöönpano",
-        "toimivalta",
-        "oikeuspaik"
-      ]
-    },
-    {
       "court": "TT",
       "source": "Työtuomioistuimen ratkaisut",
       "title": "TT 2026:43",
@@ -404,6 +387,27 @@
         "tärkeä",
         "oikeudenkäyn",
         "oikeudenkäyntikul"
+      ]
+    },
+    {
+      "court": "EUT",
+      "source": "Unionin tuomioistuin (EUT ja unionin yleinen tuomioistuin)",
+      "title": "C-773/25 GL vastaan Zurich Insurance PLC (tuomio)",
+      "url": "https://eur-lex.europa.eu/legal-content/FI/TXT/?uri=CELEX:62025CJ0773",
+      "date": "2026-12-10",
+      "keywords": "Ennakkoratkaisupyyntö – Vapauden, turvallisuuden ja oikeuden alue – Oikeudellinen yhteistyö yksityisoikeudellisissa asioissa – Tuomioistuimen toimivalta sekä tuomioiden tunnustaminen ja täytäntöönpano siviili- ja kauppaoikeuden alalla – Lugano II ‑yleissopimus – 22 artiklan 5 kohta – Tuomioiden täytäntöönpano – Sen valtion, jossa täytäntöönpano on tapahtuva tai tapahtunut, tuomioistuinten yksinomainen toimivalta – Soveltamisala – Täytäntöönpanokelpoinen oikeudenkäyntikulujen vahvistamista koskeva määräys, joka on annettu tietyssä valtiossa maksukyvyttömän oikeushenkilön osalta – Kyseisen oikeu",
+      "summary": "ECLI:EU:C:2026:1106",
+      "score": 54,
+      "topics": [
+        "Prosessi ja todistelu",
+        "Täytäntöönpano ja turvaamistoimet"
+      ],
+      "tags": [
+        "tärkeä",
+        "oikeudenkäyn",
+        "oikeudenkäyntikul",
+        "täytäntöönpano",
+        "toimivalta"
       ]
     },
     {
