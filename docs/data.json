@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T13:02:52",
+  "generated": "2027-01-01T13:33:11",
   "window_days": 120,
   "sources": [
     {
@@ -78,9 +78,9 @@
       "id": "asianajajat",
       "name": "Suomen Asianajajaliitto",
       "court": "Asianajajaliitto",
-      "ok": false,
-      "fetched": 0,
-      "error": "HTTPSConnectionPool(host='asianajajat.fi', port=443): Max retries exceeded with url: /feed/ (Caused by NewConnectionError(\"HTTPSConnection(host='asianajajat.fi', port=443): Failed to establish a new c"
+      "ok": true,
+      "fetched": 10,
+      "error": ""
     }
   ],
   "items": [
